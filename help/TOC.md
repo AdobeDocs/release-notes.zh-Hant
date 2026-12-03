@@ -6,9 +6,9 @@ breadcrumb-title: 中央發行說明
 user-guide-description: 了解 Adobe Experience Cloud 和 Experience Platform 的新功能、修正和重要注意事項。
 user-guide-url: https://www.adobe.com/tw
 color: red
-source-git-commit: 06b54e22fdb841bcb4c6ecaf50336786e43839fd
+source-git-commit: 8bcf5fd3851c9536575aec3640d65959d236c5be
 workflow-type: tm+mt
-source-wordcount: '130'
+source-wordcount: '132'
 ht-degree: 91%
 ---
 
@@ -18,6 +18,7 @@ ht-degree: 91%
 + {hide-from-toc}[Adobe系統狀態發行說明](system-status-release-notes.md)
 + 上一版的發行說明 {#previous}
   + 2026 {#2026}
+    + [2026 年 11 月](c-legacy-releases/2026/11082026.md)
     + [2026年10月](c-legacy-releases/2026/10152026.md)
     + [2026 年 9 月](c-legacy-releases/2026/09112026.md)
     + [2026年8月](c-legacy-releases/2026/08142026.md)
