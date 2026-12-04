@@ -6,9 +6,9 @@ last-update: December 2026
 last-substantial-update: 2026-13-2026
 author: mfrei
 mini-toc-levels: 2
-source-git-commit: 8bcf5fd3851c9536575aec3640d65959d236c5be
+source-git-commit: ef435bd932ac1b6d0e82b89131bef64ed8a02da9
 workflow-type: tm+mt
-source-wordcount: '42820'
+source-wordcount: '39851'
 ht-degree: 10%
 ---
 # [!DNL CX Enterprise]中央發行說明 — 2026年12月 {#top}
@@ -24,9 +24,11 @@ ht-degree: 10%
 
 ## 活動 {#events}
 
-| 應用程式 | 事件 | 說明 | 日期 | 註冊 |
-| ---------- | ---------- | ---------- | ---------- | ---------- |
-| [!DNL Adobe Experience Platform], [!DNL Real-Time CDP], [!DNL Adobe Journey Optimizer] | _Experience League LIVE_ | 更快速擴充、更靈活地演化：符合Adobe Experience Platform成長積分。 | 太平洋時間12月2日上午8:30 | [註冊](https://engage.adobe.com/ExpLeagueLive-261202.html){target="_blank"} |
+| 事件 | 說明 | 位置 |
+| ---------- | ---------- | ---------- |
+| _即將到來的活動_ | 尋找您想要出席的近期活動。 | [瀏覽](https://experienceleague.adobe.com/zh-hant/events#sortCriteria=%40el_event_start_time%20ascending&f-el_contenttype=Event%7CUpcoming%20Event){target="_blank"} |
+| _隨選事件_ | 檢視您可能遺漏的先前事件。 | [瀏覽](https://experienceleague.adobe.com/zh-hant/events#sortCriteria=date%20descending&f-el_contenttype=Event%7COn%20Demand%20Event){target="_blank"} |
+| _Adobe Summit 2027_ | 3月23 - 25日：與行銷人員、創意人員和技術人員一起參加三天的專題演講、實作實驗室和分組會議，討論如何跨Adobe Experience Cloud建立AI支援的客戶體驗。 | [註冊](https://summit.adobe.com/na/){target="_blank"} |
 
 若要尋找並註冊活動，請造訪[Experience League活動](https://experienceleague.adobe.com/zh-hant/events)。
 
@@ -36,38 +38,38 @@ ht-degree: 10%
 
 **重要：**&#x200B;某些應用程式每週發行。 若要取得最新消息，請經常造訪這些頁面。
 
-上次更新： **2026年11月30日**
+上次更新日期： **2026年12月4日**
 
 | 應用程式 | 新增日期 | 發行說明 URL | 新增功能 |
 | ------------- | ------------- | ------------- | ------------- |
 | **[!DNL Adobe Commerce]as a Cloud Service** | 2026年12月2日 | [Adobe Commerce as a Cloud Service發行說明](https://experienceleague.adobe.com/zh-hant/docs/commerce/cloud-service/release-notes){target="_blank"} | <ul><li>自訂電子郵件復本： `POST /V1/custom-email/send`接受選用的`ccEmails`和`bccEmails`陣列（12月2日；現在為Sandbox）</li><li>存貨來源指定：讀取及設定購物車專案指定來源的REST端點，加上來源及庫存可用性端點（12月2日）</li><li>購物車專案定價和折扣： `reset_custom_price`擴充功能屬性會移除自訂價格；設定為`false`的`apply_discounts`會從購物車價格規則中排除專案（12月2日）</li><li>客戶希望清單端點；傳送至`collect_taxes` webhook的自訂費用；在Admin中重新設計、可搜尋的活動和Webhook清單（12月2日）</li><li>透過GraphQL可讀取和建立產品審查（預設為停用）；用於銷退折讓單篩選、訂單和退貨(RMA)的自訂屬性（11月18日）</li><li>購物車專案的自訂屬性透過`addProductsToCart`突變；出貨專案篩選器webhook；新`observer.rma_save_before` webhook （11月10日）</li></ul>[教學課程與支援文章](#tutorials-commerce) |
-| **[!DNL Adobe Journey Optimizer]** | 2026年11月24日 | [[!DNL Journey Optimizer] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer/using/whats-new/release-notes){target="_blank"} | <ul><li>協調的行銷活動：根據先前訊息的執行中繼資料重新鎖定收件者，並使用新的對應函式讀取中繼資料值（可用性限制） （11月24日）</li><li>移轉交易式電子郵件行銷活動：移轉工作區現在支援行銷活動，因此您可以將現有行銷平台的交易式電子郵件轉換為API觸發的行銷活動（可用性限制） （11月17日）</li><li>首頁上的AI建議卡片會顯示Journey Custom Action失敗和Journey Anomaly Detected警示，並在[!DNL CX Enterprise Coworker] （可用性限制） （11月16日）中準備分析和後續步驟</li><li>Experience Manager片段的動態權杖替代：直接在內容片段中使用設定檔屬性路徑，不需要權杖對應（可用性限制） （11月5日）</li><li>個人化最佳化模型的設定檔和內容功能，以改善選件關聯性（可用性限制） （11月3日）</li></ul>[教學課程與支援文章](#tutorials-ajo) |
-| **[!DNL Adobe Brand Visibility]（先前為[!DNL Adobe LLM Optimizer]）** | 2026年11月21日 | [品牌可見度發行說明](https://abv.adobe.com/articles/release-notes){target="_blank"} | <ul><li>機會：站外推薦的執行簡報（Reddit、YouTube、引自協力廠商來源）；新內容新鮮度以及H1和Metatags機會（11月21日）</li><li>代理程式流量：檢視Adobe受管理的Fastly CDN （11月21日）上來自個人代理程式（例如ChatGPT Agent和Meta Muse）的流量</li><li>提示程式庫和策略：依市場分組和篩選的建議，搭配星級預設市場（11月21日）</li><li>AI可見性：從支援的分析排除子網域；僅匯出選取的主題（11月21日）</li><li>概覽：結合設定進度和教學課程庫的快速入門頁面（10月31日）</li><li>提示程式庫：CSV匯入會以追蹤的背景工作形式執行（10月31日）</li></ul>[教學課程與支援文章](#tutorials-llm-optimizer) |
+| **[!DNL Adobe Journey Optimizer]** | 2026年12月2日 | [[!DNL Journey Optimizer] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer/using/whats-new/release-notes){target="_blank"} | <ul><li>Vibes行動通路整合：提供Apple公事包和Google公事包通路，以及通路更新的通路安裝連結和自訂管道（12月2日）</li><li>協調的行銷活動：根據先前訊息的執行中繼資料重新鎖定收件者，並使用新的對應函式讀取中繼資料值（可用性限制） （11月24日）</li><li>移轉交易式電子郵件行銷活動：移轉工作區現在支援行銷活動，因此您可以將現有行銷平台的交易式電子郵件轉換為API觸發的行銷活動（可用性限制） （11月17日）</li><li>首頁上的AI建議卡片會顯示Journey Custom Action失敗和Journey Anomaly Detected警示，並在[!DNL CX Enterprise Coworker] （可用性限制） （11月16日）中準備分析和後續步驟</li><li>Experience Manager片段的動態權杖替代：直接在內容片段中使用設定檔屬性路徑，不需要權杖對應（可用性限制） （11月5日）</li></ul>[教學課程與支援文章](#tutorials-ajo) |
+| **[!DNL Adobe Brand Visibility]（先前為[!DNL Adobe LLM Optimizer]）** | 2026年12月2日 | [品牌可見度發行說明](https://abv.adobe.com/articles/release-notes){target="_blank"} | <ul><li>提示限制：立即使用受合約配置限制，在品牌和市場間共用（12月2日）</li><li>ABV MCP Server （付費客戶）將品牌可見度連線至外部AI助理；「詢問ABV」是產品內的對話助理（12月1日）</li><li>重新設計概觀頁面和自訂儀表板；品牌宣告事實檢查ChatGPT宣告的品牌（12月1日）</li><li>機會：站外推薦的執行簡報（Reddit、YouTube、引自協力廠商來源）；新內容新鮮度以及H1和Metatags機會（11月21日）</li><li>代理程式流量：檢視Adobe受管理的Fastly CDN （11月21日）上來自個人代理程式（例如ChatGPT Agent和Meta Muse）的流量</li><li>提示程式庫和策略：依市場分組和篩選的建議，搭配星級預設市場（11月21日）</li></ul>[教學課程與支援文章](#tutorials-llm-optimizer) |
+| **Adobe Advertising** | 搜尋、社交和Commerce： 2026年11月25日<br>DSP： 2026年12月2日<br>Creative： 2026年11月6日 | <ul><li>[搜尋、社交和Commerce的新功能](https://experienceleague.adobe.com/zh-hant/docs/advertising/search-social-commerce/home){target="_blank"}</li><li>[DSP的新功能](https://experienceleague.adobe.com/zh-hant/docs/advertising/dsp/home){target="_blank"}</li><li>[Creative的新功能](https://experienceleague.adobe.com/zh-hant/docs/advertising/creative/home){target="_blank"}</li></ul> | <ul><li>搜尋、社交和Commerce： ChatGPT廣告新增登陸頁面尾碼追蹤和Analytics報告、畫素和轉換事件建立、行銷活動檢視中的轉換量度，以及行銷活動層級的裝置、位置和自訂對象鎖定目標（11月25日）</li><li>搜尋、社交和Commerce：大部分的舊版UI功能現在都在新的UI中；ChatGPT廣告新增Target CPC和Target CPA競標、轉換行銷活動的計費事件設定，以及Adobe技術費用、可計費支出和估計稅項報告欄（11月16日）</li><li>搜尋、社交和Commerce：在最佳化產品組合中選擇使用Google Ads預算建議；保留或提高預算，絕不降低（11月4日）</li><li>DSP： ChatGPT Ads與Adobe Analytics整合，以從ChatGPT Ads促銷活動中測量網站活動（12月2日）</li><li>DSP： ChatGPT廣告（對話式廣告）新增轉換畫素和事件、行銷活動層級自訂對象、變更歷史記錄、轉換目標、點按或曝光數計費，以及自動競標和目標CPC/CPA競標（11月18日）</li><li>DSP：「區段報表」欄已重新命名；「計費報表」已新增已歸因的區段資料（11月11日）</li><li>DSP：視訊和CTV版位的位置鎖定目標設定（11月5日）<li>Creative：新的Creative資料庫會使用流量表（11月6日），為多個協力廠商託管的創意人員匯入廣告標籤</li><li>Creative： AI導向的決策樹編輯器(Beta) （10月28日）</li></ul> |
+| **[!DNL Adobe Workfront]** | 2026年12月2日（2027年第一季度） | [Adobe Workfront 產品版本](https://experienceleague.adobe.com/zh-hant/docs/workfront/using/product-announcements/product-releases/product-releases){target="_blank"} | <ul><li>公式常數；委派統一檔案核准；使用者生效日期的工作角色（12月2-3日預覽）</li><li>[!DNL Workfront Planning]的創意空間（開放Beta版，僅限Planning客戶）；接收協調員預先建立的AI共同作業人員（11月12日預覽）</li><li>新的AI Collaborator型別，專案協調員，可監視專案狀態並傳送每日或每週更新（10月29日預覽）</li><li>[!DNL CX Enterprise Coworker]取代AI助理成為在[!DNL Workfront]和已連線的Adobe系統中工作的對話式介面（從10月22日起分階段推出）</li><li>將多份檔案分組為單一核准工作流程</li></ul>[教學課程與支援文章](#tutorials-workfront) |
+| **[!DNL Adobe Workfront Fusion]** | 2026年11月30日 | [Adobe Workfront Fusion 發行活動](https://experienceleague.adobe.com/zh-hant/docs/workfront-fusion/using/fusion-release-activity/fusion-releases-2026/fusion-2026-11-30){target="_blank"} | <ul><li>深入分析頁面：聯結器作業和團隊小工具操作（11月30日）</li><li>觀看記錄模組：僅更新記錄以及新的和更新的記錄選項；資料結構UI V3；Power BI的應用程式API連線（11月30日）</li><li>可自訂的團隊角色；[!DNL Workfront Fusion]聯結器中的新監看記錄模組； Adobe Firefly Creative Production MCP聯結器（11月23日）</li><li>組織的MCP偏好設定；[!DNL CX Enterprise Coworker]模組取得「確認所有工具動作」選項和「Workfront」執行個體欄位（11月23日）</li><li>Webhook佇列UI改良；Adobe儲存：上傳檔案模組（11月16日）</li></ul>[教學課程與支援文章](#tutorials-workfront) |
+| **[!DNL Adobe Campaign]v8** | 2026年11月26日 | [[!DNL Campaign] v8 發行說明](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/releases/release-notes){target="_blank"} | <ul><li>8.10.1 （可用性限制）：連結結構描述讀取篩選會將結構描述讀取限制套用至連結的結構描述（預設為停用）；Amazon S3上傳的記憶體使用量較低；持續傳遞不再計為執行中的工作；熱點點選報告覆蓋修正</li><li>8.9.4：使用者端主控台UI主題可以儲存並在使用者之間共用</li><li>8.9.4：針對傳遞狀態和追蹤、當機、工作流程中的SQL錯誤、Snowflake/FFDA和Redshift載入，以及來自鎖定機制的CPU使用情形進行16項修正</li><li>8.9.3 （8月11日）：Adobe在升級期間套用的安全性修正；傳遞中使用的外部URL必須新增到控制面板的已核准允許清單</li><li>8.9.3： Adobe Analytics聯結器已移至Analytics 2.0 API</li></ul>[教學課程與支援文章](#tutorials-campaign) |
+| **[!DNL CX Enterprise Coworker]** | 2026年11月25日 | [[!DNL CX Enterprise Coworker] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/more-resources/release-notes){target="_blank"} | <ul><li>[!DNL Coworker Chat]： [!DNL Experience Platform]發行說明中列出的功能增強和修正</li><li>適用於團隊的[!DNL Coworker]：追蹤助理在交談中的逐步進度、較大的品牌檔案上傳和行銷活動展示板預覽（11月25日）</li><li>適用於團隊的[!DNL Coworker]：在「行銷活動設定」中變更行銷活動的品牌套件，並在不離開交談的情況下檢閱社交對象詳細資料（11月11日）</li><li>適用於團隊的[!DNL Coworker]：編輯交談旁的社交貼文，並在啟動之前（11月9日）編輯行銷活動連結的社交草稿</li><li>連結至[!DNL CX Enterprise]中央發行說明</li></ul> |
 | **[!DNL Adobe Experience Manager]as a Cloud Service** | 2026年11月19日 | [Adobe Experience Manager as a Cloud Service 最新發行說明](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current){target="_blank"} | <ul><li>功能版本2026.11.0現已推出；2026.12.0計畫於2026年12月10日推出</li><li>網站：Adobe LLM Apps可讓品牌從現有網站建立應用程式，並發佈至ChatGPT和Claude</li><li>Assets：資產使用和效能的統一深入分析控制面板；品牌感知中繼資料透過AI產生中繼資料；Content Hub更新以供公開連結共用</li><li>Forms：透過[!DNL CX Enterprise Coworker]中的自然語言請求編寫互動式通訊；從提交PDF中排除檔案附件的選項</li><li>基礎：建置和執行階段的Java 25支援；APM適用的OpenTelemetry可用性限制</li></ul>[教學課程與支援文章](#tutorials-aem) |
 | **[!DNL Adobe Campaign Classic]v7** | 2026年11月18日 | [[!DNL Campaign Classic] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/campaign-classic/using/release-notes/latest-release){target="_blank"} | <ul><li>重大漏洞的安全性更新（7.4.5、版本編號9421和7.4.4、版本編號9404、11月18日；需要重新啟動`nlserver`；Adobe代管執行個體已修正）</li><li>7.4.5 （建置9420、10月15日）：修正Analytics外部帳戶`Gone`錯誤、傳送卡在個人化擱置中、高CPU來自鎖定回圈、誤判的「垃圾郵件檢查失敗」錯誤，以及軟退信後未隔離收件者</li><li>重大漏洞的安全性更新（v7.4.3、版本編號9401、8月25日）</li><li>Adobe Analytics聯結器已移轉至Analytics 2.0 API （版本編號9400,8月11日）</li></ul>[教學課程與支援文章](#tutorials-campaign) |
 | **[!DNL Adobe Customer Journey Analytics]** | 2026年11月18日 | [Customer Journey Analytics 發行說明](https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/releases/latest?lang=en#releases){target="_blank"} | <ul><li>[!DNL CX Enterprise Coworker]：使用Content Analytics資料詢問有關您內容的問題（全面發佈） （11月18日）</li><li>自動產生元件和專案的說明（10月29日；GA 11月18日）</li><li>[!DNL Coworker]的產品內體驗： Analysis Workspace中使用開啟專案作為內容的聊天面板（10月14日；GA 11月3日）</li><li>Adobe Brand Visibility整合，以測量AI驅動的探索如何推動網站參與（10月29日）</li><li>歷程畫布：比較百分比選項顯示節點、箭頭和流失與先前時段（10月19日）的百分點變更</li></ul>[教學課程與支援文章](#tutorials-cja) |
 | **[!DNL Adobe Analytics]** | 2026年11月18日 | [[!DNL Analytics] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/analytics/release-notes/latest){target="_blank"} | <ul><li>Data Warehouse報表中的分類資料改善，包括已刪除值的空白（10月14日；GA 11月18日）</li><li>自動產生元件和專案的說明（10月29日；GA 11月18日）</li><li>視覺效果中精簡的圖例標籤（10月29日）</li><li>[!DNL Coworker Chat]：進階分析、量度變更的根本原因分析，以及在Analysis Workspace中開啟視覺效果（10月29日）</li><li>[!DNL CX Enterprise Coworker]可以將[!DNL Adobe Analytics]個專案和元件移轉至Customer Journey Analytics （10月26日）</li></ul>[教學課程與支援文章](#tutorials-analytics) |
-| **Adobe Advertising** | 搜尋、社交和Commerce： 2026年11月16日<br>DSP： 2026年11月11日<br>Creative： 2026年11月6日 | <ul><li>[搜尋、社交和Commerce的新功能](https://experienceleague.adobe.com/zh-hant/docs/advertising/search-social-commerce/home){target="_blank"}</li><li>[DSP的新功能](https://experienceleague.adobe.com/zh-hant/docs/advertising/dsp/home){target="_blank"}</li><li>[Creative的新功能](https://experienceleague.adobe.com/zh-hant/docs/advertising/creative/home){target="_blank"}</li></ul> | <ul><li>搜尋、社交和Commerce：大部分的舊版UI功能現在都在新的UI中；ChatGPT廣告新增Target CPC和Target CPA競標、轉換行銷活動的計費事件設定，以及Adobe技術費用、可計費支出和估計稅項報告欄（11月16日）</li><li>搜尋、社交和Commerce：在最佳化產品組合中選擇使用Google Ads預算建議；保留或提高預算，絕不降低（11月4日）</li><li>搜尋、Social和Commerce：使用AI Max為Google Ads促銷活動提供的促銷活動層級品牌包含、品牌排除和URL包含，並支援大量表單（11月4日）</li><li>DSP：「區段報表」欄已重新命名；「計費報表」已新增已歸因的區段資料（11月11日）</li><li>DSP：視訊和CTV版位的位置鎖定目標設定（11月5日）</li><li>DSP：Creative Studio退出Beta版；ChatGPT廣告對話式廣告（11月4日；10月29日）</li><li>Creative：新的Creative資料庫會使用流量表（11月6日），為多個協力廠商託管的創意人員匯入廣告標籤</li><li>Creative： AI導向的決策樹編輯器(Beta) （10月28日）</li></ul> |
 | **[!DNL Adobe Commerce Optimizer]** | 2026年11月16日 | [Adobe Commerce Optimizer發行說明](https://experienceleague.adobe.com/zh-hant/docs/commerce/optimizer/release-notes){target="_blank"} | <ul><li>Facet限制可透過客戶支援請求（11月16日）增加</li><li>在店面建議區塊中作為建議ID替代的參考金鑰（11月6日）</li><li>建議單位的缺貨排除篩選器（10月12日）</li><li>B2B共用目錄可自動布建為私人目錄檢視（10月1日）</li><li>多值HTTP標題觸發原則（9月9日）</li></ul>[教學課程與支援文章](#tutorials-commerce) |
-| **[!DNL Adobe Target]** | 2026年11月12日 | [[!DNL Adobe Target] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/target/using/release-notes/release-notes){target="_blank"} | <ul><li>26.11.1：「活動」清單中的[!DNL Coworker]進入點：「檢閱我的即時測試」按鈕和每個活動的「詢問[!DNL Coworker]」功能表</li><li>26.10.2：修正活動概觀中錯誤顯示的目標設定、促銷活動編輯後建立的備份建議，以及約兩週後刪除的報告預設集；新增Safari支援（視覺化體驗撰寫器或增強體驗撰寫器不支援）</li><li>26.10.1：修正A4T報告錯誤，新新增的報告套裝和原始HTML會出現，而不是視覺化體驗撰寫器中體驗片段的選件名稱</li><li>26.9.8：樣本大小電腦（Beta版），可藉由估計流量、持續時間和最低可偵測效果來規劃實驗</li></ul>[教學課程與支援文章](#tutorials-target) |
+| **[!DNL Adobe Target]** | 2026年11月12日 | [[!DNL Adobe Target] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/target/using/release-notes/release-notes){target="_blank"} | <ul><li>26.12.1 （預計12月10日）：詢問「對象」資料庫中每個對象的[!DNL Coworker]選單以及「選件」資料庫中的每個程式碼選件</li><li>26.11.1：「活動」清單中的[!DNL Coworker]進入點：「檢閱我的即時測試」按鈕和每個活動的「詢問[!DNL Coworker]」功能表</li><li>26.10.2：修正活動概觀中錯誤顯示的目標設定、促銷活動編輯後建立的備份建議，以及約兩週後刪除的報告預設集；新增Safari支援（視覺化體驗撰寫器或增強體驗撰寫器不支援）</li><li>26.10.1：修正A4T報告錯誤，新新增的報告套裝和原始HTML會出現，而不是視覺化體驗撰寫器中體驗片段的選件名稱</li></ul>[教學課程與支援文章](#tutorials-target) |
 | **[!DNL Adobe Experience Manager]6.5** | 2026年11月12日 | [[!DNL Experience Manager] 6.5 Service Pack 發行說明](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-65/content/release-notes/release-notes){target="_blank"} | <ul><li>6.5.26.0 (Service Pack 26)：跨網站、Assets和Foundation的修正和增強功能</li><li>安全性：兩個重要修正關閉中繼資料編輯器中的伺服器端範本插入漏洞</li><li>Assets： C2PA認證偵測並簽署更新資產工作流程產生的轉譯</li><li>Sites：針對頁面編輯器和站點控制檯中的對比度、鍵盤和熒幕閱讀器問題修復了超過25個協助工具</li><li>發佈執行個體上的內容片段GraphQL鎖定爭用修正（安裝內容片段GraphQL索引套件1.1.1）</li></ul>[教學課程與支援文章](#tutorials-aem) |
 | **[!DNL Adobe Marketo Engage]** | 2026年11月6 | [Marketo Engage 最新發行說明 &#x200B;](https://experienceleague.adobe.com/zh-hant/docs/marketo/using/release-notes/current){target="_blank"} | <ul><li>[!DNL CX Enterprise Coworker]計畫行銷活動技能：將行銷活動簡報轉換為[!DNL Marketo Engage]方案設定檔案</li><li>可呼叫的代理程式：以智慧行銷活動流程步驟執行的AI代理程式，並將結果寫回潛在客戶欄位</li><li>複製至此程式/資料夾選項以複製目的地</li><li>對已訂閱管理員的CRM同步狀態變更立即發出警報</li><li>[!DNL Marketo Engage]個新UI：重新整理的功能表、圖示和配置</li></ul>[教學課程與支援文章](#tutorials-marketo) |
 | **[!DNL Adobe Journey Optimizer B2B Edition]** | 2026年11月6 | [Journey Optimizer B2B Edition 發行說明](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-b2b/user/release-notes){target="_blank"} | <ul><li>目標設定檔的靜態和動態人員清單，加上人員清單篩選器以依清單成員資格包含或排除設定檔</li><li>將人員新增至靜態人員清單或從靜態人員清單移除人員的歷程動作</li><li>用來識別畫布上節點的歷程節點標籤</li><li>使用變體分割路徑歷程節點(Beta)以進行A/B測試</li><li>增強&#x200B;_接聽支援多個觸發器的事件_&#x200B;節點</li></ul>[教學課程與支援文章](#tutorials-ajo-b2b) |
 | **[!DNL Adobe Experience Manager]&#x200B;[!DNL Cloud Manager]** | 2026年11月5日 | [Experience Manager Cloud Manager 發行說明](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-manager/content/release-notes/current){target="_blank"} | <ul><li>2026.11.0： AMS程式的Web層管道會將Dispatcher和Web層設定與完整棧疊部署分開部署</li><li>2026.11.0：程式碼品質(SonarQube)掃描不會再在大型專案中失敗</li><li>2026.11.0：網站使用CSV匯出顯示正確的月份標籤；重複使用存取權杖名稱不再覆寫現有的權杖</li><li>透過Smart Build模組層級的快取改善組建效能</li><li>客戶自管金鑰 (CMK) 自助服務</li></ul>[教學課程與支援文章](#tutorials-aem) |
-| **[!DNL CX Enterprise Coworker]** | 2026年11月3日 | [[!DNL CX Enterprise Coworker] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/more-resources/release-notes){target="_blank"} | <ul><li>[!DNL Coworker Chat]： [!DNL Experience Platform]發行說明中列出的功能增強和修正</li><li>團隊的[!DNL Coworker]：從聊天、電子郵件預覽和編輯修正、隱藏清單管理、社交貼文預覽和帳戶連結（11月3日）建立行銷活動</li><li>連結至[!DNL CX Enterprise]中央發行說明</li></ul> |
 | **[!DNL Adobe Marketing Campaign Analytics]** (原稱為 [!DNL Adobe Mix Modeler]) | 2026年10月29日 | [Marketing Campaign Analytics發行說明](https://experienceleague.adobe.com/zh-hant/docs/marketing-campaign-analytics/using/releases/latest){target="_blank"} | <ul><li>完整funnel模型：在建立模型時啟用，以顯示行銷如何透過funnel移動客戶；模型深入分析新增funnel流量視覺效果（10月29日）</li><li>付費媒體頻道焦點：針對付費媒體頻道貢獻的焦點模型深入分析（8月19日）</li><li>行銷績效摘要設定：選取量度，以及收入型模型的顯示方式（8月19日）</li><li>在協調的資料集設定（8月19日）中，依來源、詳細程度和本週開始篩選資料集規則</li><li>管道Adstock （3月30日）</li></ul>[教學課程與支援文章](#tutorials-mca) |
 | **[!DNL Experience Platform]行動SDK** | 2026年10月28日 | [[!DNL Experience Platform] Mobile SDK 發行說明](https://developer.adobe.com/client-sdks/home/release-notes/){target="_blank"} | <ul><li>Brand Concierge iOS 5.10.2和Android 3.10.2：隱私權通知、代理程式訊息填補主題權杖和對齊修正（10月27日）</li><li>傳訊：iOS 5.18.0和Android 3.14.0推播權杖同步更新；Android BOM 3.25.0 （10月22日）</li><li>Edge： iOS 5.3.0和Android 3.2.0傳送裝置屬性至Edge Network，不受收集同意所影響（10月21日）</li><li>EdgeIdentity： iOS 5.2.0和Android 3.2.0新增`updateOperationalData` API （10月21日）</li><li>核心： iOS 5.13.0和Android 3.11.0新增正向作業資料規則結果（10月19日）</li></ul> |
 | **[!DNL Adobe Experience Platform and Real-Time CDP]** | 2026年10月27日 | [[!DNL Experience Platform] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/release-notes/latest){target="_blank"} | <ul><li>[!DNL CX Enterprise Coworker]：異常偵測技能（可用性限制）和通知技能；[!DNL Coworker]可在Microsoft 365 Copilot、ChatGPT和Claude中使用</li><li>目的地： 6sense帳戶（測試版）、交易台第三方受眾、交易台的新UID2轉換名稱空間 — CRM以及何時啟用一般可用</li><li>即時客戶個人檔案：支援非結構化資料（測試版）</li><li>目的地：資料登陸區域支援手動刪除Azure和AWS的匯出檔案</li><li>來源：Azure事件中樞虛擬網路允許清單已棄用</li></ul>[教學課程與支援文章](#tutorials-aep) |
-| **[!DNL Adobe Workfront]** | 2026年10月22日（2026年第四季度） | [Adobe Workfront 產品版本](https://experienceleague.adobe.com/zh-hant/docs/workfront/using/product-announcements/product-releases/product-releases){target="_blank"} | <ul><li>[!DNL CX Enterprise Coworker]取代AI助理成為在[!DNL Workfront]和已連線的Adobe系統中工作的對話式介面（從10月22日起分階段推出）</li><li>將多份檔案分組為單一核准工作流程</li><li>Workfront MCP伺服器工具集：將MCP目錄限製為特定工具集，並依產品軟體權利檔案篩選</li><li>Google Cloud平台和Azure上例項的畫布控制面板開放Beta版</li><li>費率屬性階層會自動保持連線（工作流程Ultimate）</li></ul>[教學課程與支援文章](#tutorials-workfront) |
+| **[!DNL Adobe Pass]** | 2026年10月27日(3.10.0) | [Adobe Pass 3.10.0發行說明](https://experienceleague.adobe.com/zh-hant/docs/pass/authentication/product-releases/2026/auth-rn-3100){target="_blank"} | <ul><li>3.10.0：服務權杖單一登入的整合層級控制；驗證、授權和預檢中的自訂使用者中繼資料（例如packageType）；修正OAuth2 MVPD的Apple SSO SAML錯誤</li><li>3.9.0：OAuth2 MVPD的REST API V2合作夥伴單一登入修正；REST API V2決策產生更清楚的錯誤；註冊程式碼避免視覺上的模糊字元；ESM儀表板中的預檢AuthZ量度</li><li>3.8.0：改善滾動更新的重新整理權杖處理；在次要裝置上提供更好的visitorId辨識功能；TVE Dashboard 1.5.2；修正V2 API上的HTTP 500錯誤</li></ul>[教學課程與支援文章](#tutorials-pass) |
 | **[!DNL Adobe GenStudio for Performance Marketing]** | 2026年10月15日 | [GenStudio for Performance Marketing 發行說明](https://experienceleague.adobe.com/zh-hant/docs/genstudio-for-performance-marketing/user-guide/release-notes#latest){target="_blank"} | <ul><li>可產生狀態：輪流調整內容，而非從頭再次提示</li><li>語音印刷：在具有LinkedIn和Meta等深入分析的頻道上，以您的品牌聲音提供副本</li><li>視覺提示：在選取的影像或影片中複製原版，或新增網頁URL作為參考內容</li><li>大量啟用：從單一啟用表格（9月15日）跨付費廣告頻道發佈多個已核准體驗</li><li>內容片段交換：將文字區塊取代為AEM中預先核准、可重複使用的內容片段（9月15日）</li></ul>[教學課程與支援文章](#tutorials-genstudio-marketing) |
 | **[!DNL Adobe Brand Concierge]** | 2026 年 10 月 | [Brand Concierge 發行說明](https://experienceleague.adobe.com/zh-hant/docs/brand-concierge/content/release-notes/current){target="_blank"} | <ul><li>即時交談的交談評分：代表將每個交談的評分從0分到3，並儲存在潛在客戶記錄中</li><li>智慧清單觸發器和篩選器的Marketo Engage中的禮賓活動（禮賓參與、會議排程、即時聊天）</li><li>訪客面板中的完整Marketo設定檔和聊天前表單詳細資料</li><li>Composer 2.0中的Live Chat和Meeting預訂，並移交銷售技能（9月）</li><li>使用Marketo銷售線索和公司屬性的自訂路由規則（9月）</li></ul>[教學課程與支援文章](#tutorials-brand-concierge) |
-| **[!DNL Adobe Campaign]v8** | 2026年10月15日 | [[!DNL Campaign] v8 發行說明](https://experienceleague.adobe.com/zh-hant/docs/campaign/campaign-v8/releases/release-notes){target="_blank"} | <ul><li>8.9.4：使用者端主控台UI主題可以儲存並在使用者之間共用</li><li>8.9.4：針對傳遞狀態和追蹤、當機、工作流程中的SQL錯誤、Snowflake/FFDA和Redshift載入，以及來自鎖定機制的CPU使用情形進行16項修正</li><li>8.9.3 （8月11日）： Adobe在升級期間套用的安全性修正</li><li>8.9.3：必須將傳送中使用的外部URL新增至「控制面板」的已核准允許清單</li><li>8.9.3： Adobe Analytics聯結器已移至Analytics 2.0 API</li></ul>[教學課程與支援文章](#tutorials-campaign) |
 | **[!DNL Adobe Campaign]Web使用者介面** | 2026年9月22日 | [Campaign Web UI 發行說明](https://experienceleague.adobe.com/zh-hant/docs/campaign-web/v8/release-notes/release-notes){target="_blank"} | <ul><li>LINE頻道支援：在獨立傳遞或工作流程中建立並傳送LINE訊息</li><li>預算和傳遞開始核准型別</li><li>SMS傳送現在支援訪客型目標定位</li><li>擴充和建立對象活動中的外部資料庫擴充</li><li>管理員可以限制特定側邊導覽功能表專案</li></ul>[教學課程與支援文章](#tutorials-campaign) |
 | **[!DNL Adobe System Status]** | 2026年9月16日 | [Adobe系統狀態發行說明](system-status-release-notes.md) | <ul><li>AI虛擬助理中用於連續提示的內容</li><li>根據您的權益和訂閱預設首頁、雲端和產品頁面（在&#x200B;**所有**&#x200B;和&#x200B;**我的事件**&#x200B;之間切換）</li><li>狀態MCP （測試版）：透過模型內容通訊協定，將Status API連線至AI代理程式和LLM</li><li>AI虛擬助理一般可用性（6月4日）</li><li>Status訂閱的Microsoft Teams通知（6月4日）</li></ul>[教學課程與支援文章](#status) |
 | **[!DNL CX Enterprise]** | 2026年7月10日 | [[!DNL CX Enterprise] 中央UI和管理](https://experienceleague.adobe.com/zh-hant/docs/core-services/interface/more-resources/release-notes){target="_blank"} | <ul><li>同盟來賓帳戶的[!DNL CX Enterprise]支援（7月10日）</li><li>[!DNL CX Enterprise Coworker]： CX工作流程的Agentic AI應用程式（6月11日）</li><li>Agentic AI使用監控儀表板（6月1日）</li><li>Adobe [!DNL CX Enterprise]介面重新整理（深色模式，改善協助工具） （4月20日）</li></ul> |
 | **[!DNL Adobe Commerce]** | 持續發佈 | [Adobe Commerce 和 Magento Open Source 發行說明](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/release/notes/adobe-commerce/2-4-9){target="_blank"} | <ul><li>在商店介面層級執行 REST API 產品資源庫繼承控制</li><li>`clearCart`個GraphQL突變現在可供開啟Source使用</li><li>PHP 8.5支援已新增；PHP 8.2支援已移除</li><li>REST和GraphQL API強制進行驗證碼驗證</li><li>USPS整合已移轉至OAuth 2.0的RESTful API</li><li>MariaDB 11.8/12.x和OpenSearch 3.x支援</li></ul>[教學課程與支援文章](#tutorials-commerce) |
-| **[!DNL Adobe Workfront Fusion]** | 2026 年 6 月 | [Adobe Workfront Fusion 發行活動](https://experienceleague.adobe.com/zh-hant/docs/workfront-fusion/using/fusion-release-activity/fusion-releases-2026/fusion-2026-6-1){target="_blank"} | <ul><li>重新觸發程式特定情境執行</li><li>更新為「執行一次」功能</li></ul>[教學課程與支援文章](#tutorials-workfront) |
-| **[!DNL Adobe Pass]** | 2026 年 5 月 (3.7.0.2) | [Adobe Pass 3.7.0 發行說明](https://experienceleague.adobe.com/zh-hant/docs/pass/authentication/product-releases/2026/auth-rn-370){target="_blank"} | <ul><li>OAuth2 型 MVPD 驗證的 PKCE 支援</li><li>TVE Dashboard 1.5.1</li><li>Apple SSO 設定不符的修正</li><li>HTTP 500 authorization-deny 的修正</li></ul>[教學課程與支援文章](#tutorials-pass) |
 | **[!DNL Experience Manager]案頭應用程式** | 2026 年 5 月 13 日 | [[!DNL Experience Manager] 桌面應用程式發行說明](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-desktop-app/using/release-notes){target="_blank"} | <ul><li>整體穩定性和效能的錯誤修正 (v3.0.2)</li></ul> |
 | **[!DNL Experience Manager]Assets Dynamic Media** | 2026 年 5 月 9 日 | [[!DNL Experience Manager] Assets Dynamic Media 發行說明](https://experienceleague.adobe.com/zh-hant/docs/dynamic-media-developer-resources/release-notes/s7rn2017){target="_blank"} | <ul><li>透過 HTTP/2 傳遞內容</li><li>Scene7 servlet 已新增驗證功能</li><li>FTP WebAdmin OKTA 驗證支援</li><li>Experience Cloud 組織 ID 支援觀看者分析</li><li>HTML5 檢視器中的鍵盤無障礙功能 (Image Serving 5.8.1)</li></ul> |
 | **[!DNL Adobe Campaign Standard]** | 2026年4月24日(26.2) | [[!DNL Campaign Standard] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/campaign-standard/using/release-notes/release-notes){target="_blank"} | <ul><li>Debian 13 和 PostgreSQL 17 升級</li><li>增強的動態報告可靠性</li><li>增強的IMS驗證</li><li>選項中的加密密碼型別欄位</li><li>修正AEM內容擷取錯誤</li></ul>[教學課程與支援文章](#tutorials-campaign) |
@@ -118,24 +120,19 @@ ht-degree: 10%
 
 | 應用程式 | 更新 | 說明 | 已更新 |
 | ------- | ------- | ------- | ------- |
+| [!DNL Coworker] | **整合** | [啟用您的第一個同事整合](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/customizations/integrations/enable-your-first-integration){target="_blank"} — 瞭解如何逐步啟用聯結器，並檢視它解鎖的新問題和動作。 | 2026年11月19日 |
+| [!DNL Coworker] | **個專案** | [同事專案概觀](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/projects/overview){target="_blank"} — 取得[!DNL Coworker]中專案的概觀。 | 2026年11月17 |
+| [!DNL Experience Manager] | **資產來源** | [設定Adobe Asset Sourcing入口網站](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/brand-visibility/set-up-asset-sourcing-portal){target="_blank"} — 瞭解如何使用[!DNL Coworker]設定資產來源入口網站、對應自訂[!DNL Experience Manager]中繼資料欄位、將具有範圍入口網站存取權的外部供應商上線，以及將具有自動中繼資料同步處理的廠商資產擷取到[!DNL AEM Assets]。 | 2026年11月17 |
+| [!DNL Coworker] | **AI平台** | [AI平台中的同事](https://experienceleague.adobe.com/zh-hant/docs/cx-enterprise-agentic-tools/using/tools/mcp-servers#connect-to-your-ai-platform){target="_blank"} — 瞭解如何在AI平台中使用[!DNL Coworker]，以及如何將您的AI平台連線到[!DNL Coworker]。 | 2026年11月16日 |
+| [!DNL Coworker] | **客群** | [從創意到具備同事的啟動就緒受眾](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/audiences/from-idea-to-activation-ready-audience-with-coworker){target="_blank"} — 瞭解如何將純文字請求轉換為目標行銷受眾、回答澄清問題以完善請求，並讓[!DNL Coworker]直接在平台中建立請求，以準備跨目的地啟動。 | 2026年11月12日 |
+| [!DNL Coworker] | **管理** | [稽核同事事件](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/administration/audit){target="_blank"} — 瞭解管理員如何使用[稽核]來檢閱[!DNL Coworker]在整個組織所採取的動作、追蹤非預期行為，以及與Adobe支援共用確切的工具執行。 | 2026年11月10日 |
+| [!DNL Coworker] | **管理** | [管理同事使用者](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/administration/access-control){target="_blank"} — 瞭解如何管理[!DNL Coworker]使用者並控制其存取權。 | 2026年11月9日 |
 | [!DNL Coworker] | **歷程** | [與同事加速客戶歷程協調](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/journeys/accelerate-personalized-customer-engagement){target="_blank"} — 瞭解[!DNL Coworker]如何透過識別訪客對象、在[!DNL Journey Optimizer]中建立歷程以及準備促銷訊息，將行銷目標轉換為個人化參與歷程。 | 2026年11月5日 |
 | [!DNL Coworker] | **客群** | [為什麼我的對象人數增加或減少？](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/audiences/why-your-audience-size-changed){target="_blank"}  — 瞭解如何在[!DNL Coworker]中使用純語言提示來調查未預期的對象規模變更，使用因果分析將其與營運資料連線並排除設定變更。 | 2026年11月5日 |
 | [!DNL Coworker] | **歷程** | [使用合作者比較歷程版本](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/journeys/journey-version-comparison){target="_blank"} — 瞭解如何將[!DNL Journey Optimizer]歷程的版本與活動、分支和歷程屬性的視覺比較和詳細變更摘要進行比較。 | 2026年11月4 |
 | [!DNL Coworker] | **AI平台** | [[!DNL Adobe CX Enterprise Coworker] 適用於AI平台](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/ai-platforms){target="_blank"} — 瞭解如何在Microsoft 365 Copilot、ChatGPT、Claude和其他AI平台中使用[!DNL Coworker]，包括先決條件、設定步驟、範例提示和已知限制。 | 2026年11月4 |
 | [!DNL Coworker] | **歷程** | [使用同事模擬歷程](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/journeys/simulate-journey-using-coworker){target="_blank"} — 瞭解如何在發佈之前模擬[!DNL Journey Optimizer]歷程以測試路徑、接收校樣訊息和檢閱路徑涵蓋範圍。 | 2026年11月3日 |
 | [!DNL Coworker] | **工作流程** | [同事聊天工作流程](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/workflows){target="_blank"} — 現在列出檢查[!DNL Experience Manager]工作流程和探索Dispatcher深入分析的技能，加上清查分佈、清查健康狀態、歷程和重複偵測的新受眾技能。 | 2026年11月2 |
-| [!DNL Coworker] | **開始使用** | [開始使用同事聊天](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/ui-guide){target="_blank"} — 重寫以符合目前的介面，包括帳戶功能表、導覽邊欄、**成品**、**體驗內容**，以及如何選擇組織和沙箱。 | 2026年10月26日 |
-| [!DNL Coworker] | **歷程** | [從影像建立歷程](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/journeys/create-journey-from-image){target="_blank"} — 瞭解[!DNL Coworker]如何在[!DNL Journey Optimizer]中將流程圖影像（例如行銷團隊的投影片）轉換為準備編輯的歷程。 | 2026年10月23日 |
-| [!DNL Experience Manager] | **登陸頁面** | [與同事建立並調整AEM登陸頁面](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/brand-visibility/create-and-refine-aem-landing-page){target="_blank"} — 瞭解如何使用現有的[!DNL Experience Manager]頁面作為範本、套用行銷活動內容和SEO中繼資料，以及在通用編輯器中調整影像和復本，將行銷活動簡介轉換為登陸頁面草稿。 | 2026年10月23日 |
-| [!DNL Coworker] | **警報** | [客戶警示與Experience Platform和同事](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/alerts/customer-alerts){target="_blank"} — 瞭解同事如何為[!DNL Experience Platform]管理員提供警示嚴重性、狀態、最常發生的警示型別，以及受嚴重警示影響最大的物件的對話摘要，以及如何管理訂閱。 | 2026年10月16日 |
-| [!DNL Coworker] | **資料深入分析** | [透過同事、AEM和CJA加速資料深入分析](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/data-insights/accelerate-data-insights){target="_blank"} — 瞭解[!DNL Coworker]如何連線[!DNL Experience Manager]、[!DNL Experience Platform]、Web SDK和[!DNL Customer Journey Analytics]以規劃及執行實作，讓網站參與資料準備好進行分析。 | 2026年10月14日 |
-| [!DNL Coworker] | **Experience League LIVE** | [同事已解除鎖定](https://www.youtube.com/live/hrNuDVQFtLA){target="_blank"}：同事中的對象和歷程B2C功能 | 2026年10月8日 |
-| [!DNL Coworker] | **行銷活動** | [與同事一起規劃數位行銷活動啟動](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/workflow-and-planning/plan-digital-campaign-launch){target="_blank"} — 瞭解如何透過一次聊天中建立對象、歷程、內容和登陸頁面，以規劃及啟動B2C行銷活動。 | 2026年10月8日 |
-| [!DNL Adobe Target] | **最佳化** | [加速使用同事、AEM和Target的實驗](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/optimization/accelerate-experimentation){target="_blank"} — 檢視跨產品工作流程，在WKND Magazine頁面上建立實驗，讓同事協調達成目標所需的Adobe功能。 | 2026年10月8日 |
-| [!DNL Coworker] | **技能** | [使用資料驗證技能驗證資料集品質](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/data-insights/validate-dataset-quality-for-cja){target="_blank"} — 瞭解資料驗證技能如何在您建立儀表板和歷程之前，檢查Customer Journey Analytics資料集的結構描述、身分和欄位品質問題。 | 2026年10月8日 |
-| [!DNL Coworker] | **技能** | [管理及反複處理技能](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/customizations/skills/manage-and-iterate-on-skills){target="_blank"} — 瞭解如何編輯、評估基準比較，以及隨著時間推移刪除技能。 | 2026年10月8日 |
-| [!DNL Coworker] | **整合** | [瞭解同事中的整合](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/customizations/integrations/understanding-integrations-in-coworker){target="_blank"} — 取得同事中的整合導覽，包括內容、您為何要使用以及如何使用介面。 | 2026年10月8日 |
-| [!DNL Coworker] | **外掛程式** | [管理您組織的外掛程式](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/customizations/plugins/manage-plugins-for-your-org){target="_blank"} — 瞭解管理員如何使用核准的外掛程式來延長同事聊天時間，並控管技能和相關工具的存取權。 | 2026年10月8日 |
 
 [頁面頂端](#top)
 
@@ -156,11 +153,7 @@ ht-degree: 10%
 | 發佈日期 | 應用程式 | 名稱 | 類型 | 說明 |
 | ---------- | ---------- | ---------- | ---------- | ---------- |
 | 2026年12 | [!DNL Experience Platform], [!DNL Real-Time CDP], [!DNL Journey Optimizer] | [[!DNL Experience League LIVE]：使用Adobe Experience Platform成長積分，更快速擴充、更靈活地演化](https://engage.adobe.com/ExpLeagueLive-261202.html){target="_blank"} | 事件 | 瞭解[!DNL Experience Platform]成長積分，這是隨著您的需求變更而為[!DNL Real-Time CDP]或[!DNL Journey Optimizer]投資新增容量的彈性方式。 於太平洋時間12月2日上午8:30上線。 |
-| 2026 年 10 月 | [!DNL Experience Platform] | [AI助理安全性總覽](https://experienceleague.adobe.com/zh-hant/docs/platform-learn/tutorials/ai-assistant/security-overview){target="_blank"} | 影片 | 根據Adobe的AI Assistant安全性說明書，取得Adobe Experience Platform中AI Assistant背後的安全性功能概觀。 |
-| 2026 年 10 月 | [!DNL Real-Time CDP] | [監視並解決成長信用超額](https://experienceleague.adobe.com/zh-hant/docs/platform-learn/tutorials/license-usage/growth-credits/monitor-and-address-growth-credit-overage){target="_blank"} | 教學課程 | 瞭解如何在Adobe Experience Platform中監控成長信用使用情況，並在超額影響您的帳戶之前解決超額問題。 |
-| 2026 年 10 月 | [!DNL Real-Time CDP] | [排程串流容量](https://experienceleague.adobe.com/zh-hant/docs/platform-learn/tutorials/license-usage/growth-credits/schedule-streaming-capacity){target="_blank"} | 影片 | 瞭解如何在重大業務事件之前排程額外的串流容量，讓Experience Platform在流量激增期間保持即時服務順暢運作。 |
-| 2026 年 10 月 | [!DNL Real-Time CDP] | [成長積分](https://experienceleague.adobe.com/zh-hant/docs/platform-learn/tutorials/license-usage/growth-credits/what-are-growth-credits){target="_blank"} | 影片 | 瞭解什麼是增長積分，以及它們如何幫助Adobe Experience Platform客戶管理超過其合約限制的使用量。 |
-| 2026 年 10 月 | [!DNL Real-Time CDP] | [管理批次對象容量](https://experienceleague.adobe.com/zh-hant/docs/platform-learn/tutorials/license-usage/growth-credits/manage-batch-audience-capacity){target="_blank"} | 影片 | 瞭解如何使用增長點數來新增批次對象評估容量，以便Experience Platform跟上行銷團隊的需求。 |
+| 2026 年 11 月 | [!DNL Experience Platform] | [建立對象](https://experienceleague.adobe.com/zh-hant/docs/platform-learn/tutorials/audiences/audience-builder/create-audiences){target="_blank"} | 影片 | 瞭解如何定義對象，以及在[!DNL Experience Platform]中使用批次和串流評估（針對目前的對象介面更新）。 |
 
 <!-- 
 #### New [!DNL Experience Platform] support knowledge base articles{#kb-aep}
@@ -172,6 +165,8 @@ New articles and updates to existing articles for [!DNL Experience Platform].
 | June 2026 | [SFTP destination connection fails in Adobe Experience Platform](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-33771) | New article | Learn about the solutions to the issue when the SFTP destination connection fails in Adobe Experience Platform even when all required IP addresses are allow-listed and the credentials are correct because the SFTP server supports only outdated SSH key exchange algorithms that are incompatible with the validator. |
 -->
 
+[頁面頂端](#top)
+
 ### [!DNL Adobe Real-Time CDP]影片和支援文章 {#tutorials-rtcdp}
 
 如需新功能和修正，請參閱[[!DNL Experience Platform] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/experience-platform/release-notes/latest){target="_blank"}，其中也涵蓋[!DNL Real-Time CDP]。
@@ -182,7 +177,9 @@ New articles and updates to existing articles for [!DNL Experience Platform].
 
 | 發佈日期 | 名稱 | 類型 | 說明 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026 年 8 月 | [瞭解您的對象及其啟用位置](https://experienceleague.adobe.com/zh-hant/docs/cx-enterprise-agentic-tools/using/in-action/query-audiences){target="_blank"} | 文章 | 瞭解如何使用透過CX [!DNL Coworker]閘道連線至Real-Time CDP的AI使用者端來評估對象健康情況、找出啟用差距，以及取得您區段的策略建議，而不需導覽多個平台畫面。 |
+| 2026年12 | [匯入帳戶對象](https://experienceleague.adobe.com/zh-hant/docs/platform-learn/tutorials/audiences/audience-builder/import-account-audiences){target="_blank"} | 影片 | 瞭解如何將外部帳戶清單匯入至[!DNL Real-Time CDP B2B Edition]做為帳戶對象，將其啟用至目的地，以及將這些帳戶從其他對象中排除。 |
+| 2026年12 | [設定ZoomInfo目的地](https://experienceleague.adobe.com/zh-hant/docs/platform-learn/tutorials/destinations/configure-the-zoominfo-destination){target="_blank"} | 影片 | 瞭解如何在[!DNL Experience Platform]中設定ZoomInfo目的地，並將帳戶對象傳送至ZoomInfo，包括連線、對應欄位以及檢查您的帳戶是否相符。 |
+| 2026 年 11 月 | [Adobe清潔素描技術如何解除鎖定隱私權優先的資料共同作業](https://experienceleague.adobe.com/zh-hant/docs/platform-learn/tutorials/collaboration/rtcdp-collaboration-clean-sketches-overview){target="_blank"} | 影片 | 瞭解為什麼Adobe乾淨素描技術建立、其解鎖的使用案例、其運作方式，及其主要的隱私權區分因素。 |
 
 **更多說明**
 
@@ -212,17 +209,21 @@ New articles and updates to existing articles for [!DNL Analytics].
 
 如需新功能和修正，請參閱[[!DNL Customer Journey Analytics] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/analytics-platform/using/releases/latest?lang=en#releases){target="_blank"}。
 
-#### [!DNL Customer Journey Analytics] 最新教學課程
+尋找Customer Journey Analytics的[教學課程影片](https://experienceleague.adobe.com/zh-hant/docs/customer-journey-analytics-learn/tutorials/overview)。
 
-全新的 [!DNL Customer Journey Analytics] 教學課程
+<!-- 
+#### New [!DNL Customer Journey Analytics] tutorials
 
-| 發佈日期 | 名稱 | 類型 | 說明 |
+New tutorials published for [!DNL Customer Journey Analytics].
+
+| Published | Name | Type | Description |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026 年 9 月 | [在Analysis Workspace專案中將區段用作維度](https://experienceleague.adobe.com/zh-hant/docs/customer-journey-analytics-learn/tutorials/components/filters/use-filters-as-dimensions){target="_blank"} | 影片 | 瞭解在Analysis Workspace專案中做為維度使用時，如何比較和視覺化區段。 |
-| 2026 年 9 月 | [建立快速區段](https://experienceleague.adobe.com/zh-hant/docs/customer-journey-analytics-learn/tutorials/components/filters/create-a-quick-filter){target="_blank"} | 影片 | 瞭解如何直接在您的專案中建立快速區段，以根據簡單條件分段元件資料並立即檢視結果。 |
-| 2026 年 9 月 | [區段總覽](https://experienceleague.adobe.com/zh-hant/docs/customer-journey-analytics-learn/tutorials/components/filters/introduction-to-filters-in-cja){target="_blank"} | 影片 | 瞭解Customer Journey Analytics中區段產生器的關鍵元件。 |
-| 2026 年 9 月 | [探索自由格式表格中的列和欄設定](https://experienceleague.adobe.com/zh-hant/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/freeform-tables/cja-explore-row-and-column-settings-in-freeform-tables){target="_blank"} | 影片 | 瞭解Analysis Workspace中自由格式表格設定及其如何影響傳入這些表格的資料。 |
-| 2026 年 9 月 | [在Analysis Workspace中使用日期範圍和比較](https://experienceleague.adobe.com/zh-hant/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/calendar-and-date-ranges/cja-use-date-ranges-and-comparisons){target="_blank"} | 影片 | 瞭解如何在專案中使用日期範圍比較來分析效能。 |
+| September 2026 | [Use segments as dimensions in Analysis Workspace projects](https://experienceleague.adobe.com/zh-hant/docs/customer-journey-analytics-learn/tutorials/components/filters/use-filters-as-dimensions){target="_blank"} | Video | Learn how to compare and visualize segments when used as dimensions in Analysis Workspace projects. |
+| September 2026 | [Create a quick segment](https://experienceleague.adobe.com/zh-hant/docs/customer-journey-analytics-learn/tutorials/components/filters/create-a-quick-filter){target="_blank"} | Video | Learn how to create quick segments directly in your projects to segment component data on simple criteria and see results immediately. |
+| September 2026 | [Segments overview](https://experienceleague.adobe.com/zh-hant/docs/customer-journey-analytics-learn/tutorials/components/filters/introduction-to-filters-in-cja){target="_blank"} | Video | Learn about the key components of Segment Builder in Customer Journey Analytics. |
+| September 2026 | [Explore row and column settings in freeform tables](https://experienceleague.adobe.com/zh-hant/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/freeform-tables/cja-explore-row-and-column-settings-in-freeform-tables){target="_blank"} | Video | Learn about the settings in freeform tables in Analysis Workspace and how they affect the data coming into those tables. |
+| September 2026 | [Use date ranges and comparisons in Analysis Workspace](https://experienceleague.adobe.com/zh-hant/docs/customer-journey-analytics-learn/tutorials/analysis-workspace/calendar-and-date-ranges/cja-use-date-ranges-and-comparisons){target="_blank"} | Video | Learn how to use date range comparisons in your project to analyze performance. | 
+-->
 
 <!--
 #### New [!DNL Customer Journey Analytics] support knowledge base{#kb-cja}
@@ -240,6 +241,8 @@ New articles and updates to existing articles for [!DNL Customer Journey Analyti
 
 * [Marketing Campaign Analytics檔案](https://experienceleague.adobe.com/zh-hant/docs/marketing-campaign-analytics/using/overview){target="_blank"}，以尋找產品概述、操作指南和發行資訊。
 
+[頁面頂端](#top)
+
 ### [!DNL Adobe Experience Manager]影片和支援文章 {#tutorials-aem}
 
 如需新功能和修正專案，請參閱[[!DNL Experience Manager] as a Cloud Service發行說明](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current){target="_blank"}。
@@ -254,24 +257,15 @@ Experience Manager as a Cloud Service的最新影片教學課程和支援文章�
 
 | 發佈日期 | 應用程式 | 名稱 | 格式 | 說明 |
 | ---------- | ---------- | ---------- | ---------- | ---------- |
+| 2026年12 | [!DNL AEM Forms] | [使用地址建議和對映來增強文字輸入核心元件](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/cloud-service/forms/address-auto-complete/introduction){target="_blank"} | 程式碼範例 | 瞭解如何使用即時地址建議和互動式地圖來增強AEM Forms文字輸入核心元件，以便使用者能夠以視覺化方式選取地址並確認其位置。 |
+| 2026 年 11 月 | [!DNL AEM Sites] | [AEM Edge功能概觀](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/cloud-service/edge-functions/overview#what-are-aem-edge-functions){target="_blank"} | 影片 | 瞭解AEM Edge功能的價值，檢視功能示範，並尋找教學課程以開始使用。 |
+| 2026 年 11 月 | [!DNL AEM Sites] | [使用CDN層級OIDC驗證限制頁面存取](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/sites/edge-delivery-services/authentication/cdn-oidc-authentication){target="_blank"} | 教學課程 | 瞭解如何使用Google做為身分提供者的範例，限制對CDN層級OpenID Connect (OIDC)驗證的Edge Delivery Services網站區段的存取。 |
+| 2026 年 11 月 | [!DNL AEM Forms] | [使用自訂AEM元件來顯示產生的PDF](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/cloud-service/forms/embed-pdf-component/introduction){target="_blank"} | 程式碼範例 | 瞭解如何建立可重複使用的AEM Embed PDF元件，該元件會叫用AEM Forms檔案產生服務並透過Adobe PDF Embed API顯示產生的PDF。 |
+| 2026 年 11 月 | [!DNL AEM Assets] | [讓品牌感知中繼資料運作](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/assets/metadata/brand-aware-metadata#apply-brand-aware-metadata-to-assets){target="_blank"} | 影片 | 瞭解如何為品牌感知中繼資料編寫更好的提示，以及如何將其套用並在您的資產上使用。 |
+| 2026 年 11 月 | [!DNL AEM Forms] | [在Node.js應用程式中使用Headless最適化表單](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/cloud-service/forms/aem-headless-forms/introduction){target="_blank"} | 程式碼範例 | 瞭解如何在Node.js應用程式中以無周邊方式使用最適化表單。 |
+| 2026 年 11 月 | [!DNL AEM Assets] | 在Assets檢視中[大量匯入](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/assets/authoring/bulk-import){target="_blank"} | 影片 | 瞭解如何在AEM Assets Assets檢視中大量匯入資產。 |
 | 2026 年 11 月 | [!DNL AEM Assets] | [處理輪廓](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/assets/authoring/processing-profiles){target="_blank"} | 影片 | 瞭解如何在AEM Assets中處理設定檔。 |
 | 2026 年 11 月 | [!DNL AEM Assets] | [設定並設定品牌感知中繼資料](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/assets/metadata/brand-aware-metadata#set-up-and-configure-brand-aware-metadata){target="_blank"} | 影片 | 瞭解如何在AEM Assets中設定並設定品牌感知中繼資料。 |
-| 2026 年 10 月 | [!DNL AEM Sites] | [Adobe LLM應用程式總覽](https://experienceleague.adobe.com/zh-hant/docs/llm-apps/using/overview){target="_blank"} | 影片 | 瞭解什麼是Adobe LLM應用程式，以及它對您的品牌有何作用。 |
-| 2026 年 10 月 | [!DNL AEM Forms] | [建立一般對應元件以顯示依狀態提交的表單](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/cloud-service/forms/generic-map-component/introduction){target="_blank"} | 程式碼範例 | 瞭解如何在AEM Sites中建置通用的互動式USA地圖元件，依狀態顯示表單提交。 |
-| 2026 年 10 月 | [!DNL AEM Sites], [!DNL AEM Assets], [!DNL AEM Forms] | [透過OpenTelemetry的可觀察性概觀](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/opentelemetry-in-aem){target="_blank"} | 文章 | 瞭解AEM as a Cloud Service中透過OpenTelemetry提供的可觀察性，以及為何使用、何時使用以及如何使用。 |
-| 2026 年 10 月 | [!DNL AEM Sites], [!DNL AEM Assets], [!DNL AEM Forms] | [設定OpenTelemetry以深入分析AEM應用程式](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/cloud-service/observability-via-opentelemetry/configure-opentelemetry){target="_blank"} | 教學課程 | 瞭解如何在AEM as a Cloud Service中設定OpenTelemetry，包括YAML設定檔、Cloud Manager密碼、設定管道和驗證。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | [管理許可權](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/assets/governance/permissions-management){target="_blank"} | 影片 | 瞭解如何在AEM Assets Assets檢視中管理許可權和存取權。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | [管理AEM Assets的存取權](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/assets/governance/grant-access){target="_blank"} | 影片 | 瞭解如何授與及管理AEM Assets的存取權。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | [Assets檢視中的智慧標籤和分類管理](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/assets/metadata/tagging-and-taxonomy){target="_blank"} | 影片 | 瞭解智慧標籤、如何封鎖不要的智慧標籤，以及如何在AEM Assets Assets檢視中管理和使用標籤分類法。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | [品牌感知中繼資料](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/assets/metadata/brand-aware-metadata){target="_blank"} | 影片 | 瞭解AEM Assets提示編輯器如何透過AI產生的品牌感知中繼資料自動增強您的資產。 |
-| 2026 年 10 月 | [!DNL AEM Sites], [!DNL AEM Forms] | [使用Co-worker建立AEM Sites，使用最適化表單與我們連絡的頁面](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/cloud-service/forms/aem-forms-coworker/using-coworker-with-aem-forms){target="_blank"} | 文章 | 瞭解如何使用Co-worker建立內嵌最適化表單的AEM Sites聯絡我們頁面，包括自動填入城市和州的郵遞區號查詢功能，以及在Azure儲存空間中儲存資料的提交流程。 |
-| 2026 年 10 月 | [!DNL AEM Sites] | [使用CX Enterprise Coworker創作AEM Sites頁面](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/brand-visibility/author-web-pages){target="_blank"} | 影片 | 瞭解CX Enterprise Coworker如何協助您在AEM Sites頁面上撰寫新體驗，包括使用視覺內容片段建立首頁促銷活動。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | [與同事一起在AEM Assets中建立您的品牌](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/chat/use-cases/brand-visibility/onboard-aem-assets){target="_blank"} | 影片 | 瞭解如何使用同事在AEM Assets中設定及設定您的DAM。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | [Assets檢視中的中繼資料表單](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/assets/metadata/metadata-schemas-and-forms){target="_blank"} | 影片 | 瞭解如何在AEM Assets Assets檢視中設定和使用中繼資料表單。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | [使用資產檢視](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/assets/overview#browse-search-and-download-assets-in-the-assets-view){target="_blank"} | 影片 | 瞭解在AEM Assets Assets檢視中瀏覽、搜尋和下載資產的基本知識。 |
-| 2026 年 10 月 | [!DNL AEM Forms] | [使用Microsoft Entra的安全AEM Forms入口網站](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/cloud-service/forms/aem-with-entra-id/secure-forms-portal-wth-entra){target="_blank"} | 教學課程 | 瞭解如何使用Microsoft Entra ID保護AEM Forms Portal的安全。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | [AEM Assets Assets檢視中的Dynamic Media](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/assets/asset-distribution/dynamic-media){target="_blank"} | 影片 | 瞭解如何在AEM Assets Assets檢視中檢視Dynamic Media轉譯。 |
-| 2026 年 10 月 | [!DNL AEM Assets] | [Assets檢視報告和深入分析](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/assets/governance/insights){target="_blank"} | 影片 | 瞭解如何在AEM Assets Assets檢視中使用見解和報表，以瞭解資產使用情況。 |
 
 #### 新的 [!DNL Experience Manager] 支援知識庫{#kb-aem}
 
@@ -814,6 +808,8 @@ Experience Manager as a Cloud Service的最新影片教學課程和支援文章�
 | 2026 年 11 月 | AEM中存在重複的Dynamic Media設定時，[Assets仍保留在前置處理中](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-46772) | 新文章 | 瞭解當AEM Assets as a Cloud Service中的資產維持在`pre-processing`狀態（即使在重新處理之後），且Dynamic Media [!UICONTROL 一般設定]頁面顯示&#x200B;*無法擷取資料*&#x200B;時，此問題的解決方案。 |
 | 2026 年 11 月 | [HTTP *403 Forbidden*&#x200B;和Adobe Experience Manager Cloud Manager沙箱程式中的無限載入](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-44205) | 新文章 | 瞭解當使用者（包括管理員）在存取Cloud Manager沙箱方案時看到無限載入進度環和&#x200B;*403禁止存取*&#x200B;錯誤時，問題的解決方案。 |
 
+[頁面頂端](#top)
+
 ### [!DNL Adobe Commerce]影片和支援文章 {#tutorials-commerce}
 
 如需新功能和修正專案，請參閱[[!DNL Adobe Commerce] as a Cloud Service發行說明](https://experienceleague.adobe.com/zh-hant/docs/commerce/cloud-service/release-notes){target="_blank"}或 [!DNL Adobe Commerce] 與 [!DNL Magento Open Source]&#x200B;[&#128279;](https://experienceleague.adobe.com/zh-hant/docs/commerce-operations/release/notes/adobe-commerce/overview){target="_blank"}的發行說明。
@@ -829,15 +825,7 @@ Experience Manager as a Cloud Service的最新影片教學課程和支援文章�
 
 | 發佈日期 | 名稱 | 類型 | 說明 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026 年 10 月 | [導覽：瀏覽商店設定和系統功能表](https://experienceleague.adobe.com/zh-hant/docs/commerce-learn/tutorials/admin/store-configuration-and-system-menu){target="_blank"} | 影片 | 導覽Adobe Commerce中的商店設定和系統選單，其中涵蓋產品網格、篩選、儲存的檢視和全商店設定。 |
-| 2026 年 10 月 | [展示：管理客戶](https://experienceleague.adobe.com/zh-hant/docs/commerce-learn/tutorials/customers/customer-groups){target="_blank"} | 影片 | 瞭解Adobe Commerce中的客戶群組如何讓您為特定型別的客戶量身打造定價、稅捐規則、類別可見度和私人銷售。 |
-| 2026 年 9 月 | [Adobe Commerce Developer Agent總覽](https://experienceleague.adobe.com/zh-hant/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-overview-technical-video){target="_blank"} | 影片 | 瞭解Adobe Commerce Developer Agent如何將純英文請求轉換為已部署、經過測試的店面功能，從創意到即時測試，無需手動編碼。 |
-| 2026 年 9 月 | [Adobe Commerce Developer Agent藍圖及開發階段](https://experienceleague.adobe.com/zh-hant/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-blueprint-and-develop-stages-technical-video){target="_blank"} | 影片 | 瞭解開發人員代理如何將純英文購物車限制規則轉換為已核准的Blueprint，然後產生並自我驗證正在運作的webhook程式碼。 |
-| 2026 年 9 月 | [Adobe Commerce Developer Agent連線整合](https://experienceleague.adobe.com/zh-hant/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-connect-integrations-technical-video){target="_blank"} | 影片 | 瞭解在開啟功能之前，如何將開發人員代理程式的程式碼連線到App Builder、您的Adobe Commerce執行個體和GitHub。 |
-| 2026 年 9 月 | [Adobe Commerce Developer Agent設定和測試](https://experienceleague.adobe.com/zh-hant/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-configure-and-test-technical-video){target="_blank"} | 影片 | 瞭解如何設定購物車限制規則的商業設定，並在店面測試該規則，而不會變更程式碼或重新部署。 |
-| 2026 年 9 月 | [Adobe Commerce Developer Agent部署、關聯及安裝](https://experienceleague.adobe.com/zh-hant/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-deploy-associate-and-install-technical-video){target="_blank"} | 影片 | 瞭解如何部署開發人員代理程式的應用程式，然後將其關聯並安裝在Adobe Commerce管理員中，以啟動新的webhook功能。 |
-| 2026 年 9 月 | [Adobe Commerce Developer Agent移轉現有代碼](https://experienceleague.adobe.com/zh-hant/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-migrate-existing-code-technical-video){target="_blank"} | 影片 | 瞭解如何使用移轉評估工具來掃描舊版模組，然後讓開發人員代理程式將其重建為已測試的App Builder擴充功能。 |
-| 2026 年 9 月 | [Adobe Commerce Developer Agent結論](https://experienceleague.adobe.com/zh-hant/docs/commerce-learn/tutorials/extensibility/commerce-developer-agent/adobe-commerce-developer-agent-conclusion-technical-video){target="_blank"} | 影片 | Commerce Developer Agent逐步解說的總結，將需求或舊版擴充功能運用到正常運作、經過測試的商店功能，無需手動編碼。 |
+| 2026 年 11 月 | [瞭解如何搭配Adobe Commerce使用GraphQL](https://experienceleague.adobe.com/zh-hant/docs/commerce-learn/tutorials/apis-and-integration/graphql-rest/intro-graphql){target="_blank"} | 教學課程 | 瞭解如何將GraphQL與Adobe Commerce搭配使用，從連線至商店及進行簡單的未驗證通話，到使用客戶驗證來擷取客戶資訊。 |
 
 #### 新的 [!DNL Commerce] 支援知識庫{#kb-commerce}
 
@@ -856,10 +844,6 @@ Adobe Commerce 的新文章和現有文章的更新。
 #### [!DNL Target] 最新教學課程
 
 如需最新內容，請造訪 [!DNL Adobe Target] [教學課程](https://experienceleague.adobe.com/zh-hant/docs/target-learn/tutorials/overview)。
-
-| 發佈日期 | 名稱 | 類型 | 說明 |
-| ----------- | ---------- | ---------- | ---------- |
-| 2026 年 10 月 | [以設定檔屬性為基礎的建議](https://experienceleague.adobe.com/zh-hant/docs/target-learn/tutorials/recommendations/most-viewed-by-profile-attribute){target="_blank"} | 影片 | 瞭解如何使用Adobe Target的「依設定檔屬性檢視次數最多」功能，提供當地語系化、區段專屬的建議，而非一刀切的人氣清單。 |
 
 ### [!DNL Adobe Campaign]影片和支援文章 {#tutorials-campaign}
 
@@ -886,6 +870,8 @@ Adobe Commerce 的新文章和現有文章的更新。
 | --------- | ---- | ---- | ----------- |
 | 2026 年 11 月 | 已取消或已停止的傳遞無法存取[映象頁面](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-52534) | 新文章 | 瞭解當Adobe Campaign v8中未顯示某些電子郵件傳送的映象頁面、受影響的傳送具有&#x200B;*已取消*&#x200B;或&#x200B;*已停止*&#x200B;狀態，且轉譯映象頁面所需的傳送資源已無法使用時，此問題的解決方案。 |
 
+[頁面頂端](#top)
+
 ### [!DNL Adobe Journey Optimizer]影片和支援文章 {#tutorials-ajo}
 
 如需新功能和修正，請參閱[[!DNL Journey Optimizer] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer/using/whats-new/release-notes){target="_blank"}。
@@ -896,13 +882,14 @@ Adobe Commerce 的新文章和現有文章的更新。
 
 | 發佈日期 | 應用程式 | 名稱 | 類型 | 說明 |
 | ---------- | ---------- | ---------- | ---------- | ---------- |
-| 2026 年 10 月 | [!DNL Journey Optimizer] | [使用管道最佳化來觸及他們參與的客戶](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/tutorials/journeys/use-channel-optimization){target="_blank"} | 影片 | 瞭解如何使用動作群組來結合電子郵件、推播和簡訊，然後透過手動優先順序、客戶偏好設定或 AI 參與分數來最佳化頻道選擇。 |
-| 2026 年 10 月 | [!DNL Journey Optimizer] | [使用自然語言建立歷程條件](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/tutorials/journeys/create-journey-conditions-using-natural-language){target="_blank"} | 影片 | 瞭解[!DNL Journey Optimizer] AI如何在不撰寫運算式語言的情況下將純英文提示轉換為歷程條件。 |
-| 2026 年 10 月 | [!DNL Journey Optimizer] | [探索忠誠度挑戰的設定選項](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/loyalty/set-up-loyality/explore-the-configuration-options-for-loyalty-challenges){target="_blank"} | 影片 | 探索支援忠誠度挑戰的設定選項，包括全域設定、報告、獎勵、事件對應、產品詳細目錄和排除。 |
-| 2026 年 10 月 | [!DNL Journey Optimizer] | [設定Android的即時更新](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/tutorials/channels/live-activities/android-live-updates){target="_blank"} | 影片 | 瞭解如何在Journey Optimizer中設定Android即時更新管道，以透過行銷活動和API提供即時、永久的客戶體驗。 |
-| 2026 年 10 月 | [!DNL Journey Optimizer] | [設定熟客資料擷取：連線並對應熟客資料](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/loyalty/set-up-loyality/set-up-loyalty-data-ingestion/connect-and-map-loyalty-data){target="_blank"} | 影片 | 瞭解如何建立HTTP API連線和資料流程，然後將傳入的忠誠度設定檔和事件欄位對應到您在Journey Optimizer Loyalty中的資料集。 |
-| 2026 年 10 月 | [!DNL Journey Optimizer] | [設定忠誠度資料擷取：驗證忠誠度資料並設定績效報表](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/loyalty/set-up-loyality/set-up-loyalty-data-ingestion/verify-loyalty-data-and-configure-performance-reporting){target="_blank"} | 影片 | 瞭解如何在Experience Platform中驗證熟客方案設定檔和事件資料，然後選取資料集並在熟客方案績效設定中優先處理KPI。 |
-| 2026 年 10 月 | [!DNL Journey Optimizer] | [設定熟客資料擷取：準備熟客資料結構](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/loyalty/set-up-loyality/set-up-loyalty-data-ingestion/prepare-loyalty-data-structures){target="_blank"} | 影片 | 瞭解如何設定在Experience Platform中接收忠誠度會員和事件資料所需的XDM結構描述和已啟用設定檔的資料集。 |
+| 2026年12 | [!DNL Journey Optimizer] | [開始使用行銷人員適用的Adobe Journey Optimizer Loyalty](https://experienceleague.adobe.com/en/courses/ajo-get-started-with-adobe-journey-optimizer-loyalty-for-marketers){target="_blank"} | 課程 | 瞭解如何設定和啟動AI個人化的忠誠度挑戰、建置內容和歷程，以及使用報告和忠誠度分析來評估挑戰效能。 |
+| 2026 年 11 月 | [!DNL Journey Optimizer] | 用於產生內容的[AI助理概述](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/tutorials/content-management/ai-assistant/ai-assistant-for-content-generation-overview){target="_blank"} | 影片 | 瞭解用於內容產生的AI Assistant如何透過主動建議文字和影像的內容變數來幫助行銷人員。 |
+| 2026 年 11 月 | [!DNL Journey Optimizer] | [建立歷程簡介](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/tutorials/journeys/introduction-to-building-a-journey){target="_blank"} | 影片 | 瞭解在歷程畫布中建立歷程的基本概念。 已針對目前的介面更新。 |
+| 2026 年 11 月 | [!DNL Journey Optimizer] | [角色和使用者介面](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/tutorials/introduction-to-journey-optimizer/roles-and-the-user-interface-feature-video){target="_blank"} | 影片 | 瞭解如何導覽[!DNL Journey Optimizer]、瞭解四個主要使用者角色，並尋找與您的角色相關的工具和設定，包括組織、沙箱和許可權如何塑造您的工作區。 |
+| 2026 年 11 月 | [!DNL Journey Optimizer] | [發佈歷程並瞭解歷程狀態](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/tutorials/journeys/publish-a-journey){target="_blank"} | 影片 | 瞭解歷程的不同狀態以及發佈的影響。 已針對目前的介面更新。 |
+| 2026 年 11 月 | [!DNL Journey Optimizer] | [使用案例：對象資格](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/tutorials/journeys/use-cases/use-case-audience-qualification){target="_blank"} | 影片 | 瞭解對象資格歷程的使用案例、如何透過對象資格建立歷程，以及套用哪些最佳實務。 更新以建議串流對象。 |
+| 2026 年 11 月 | [!DNL Journey Optimizer] | [使用案例：業務事件](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/tutorials/journeys/use-cases/use-case-business-event){target="_blank"} | 影片 | 瞭解如何使用業務事件觸發非人員相關事件的歷程，以及如何使用事件資料進行個人化傳訊。 已針對目前的介面更新。 |
+| 2026 年 11 月 | [!DNL Journey Optimizer] | [主要功能](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/tutorials/introduction-to-journey-optimizer/key-capabilities){target="_blank"} | 影片 | 瞭解[!DNL Journey Optimizer]的主要功能，從客戶資料和受眾到歷程、管道、內容、決策和忠誠度，以及AI可在何處支援您的工作。 |
 
 #### 新的 [!DNL Journey Optimizer] 支援知識庫{#kb-ajo}
 
@@ -940,7 +927,6 @@ Adobe Commerce 的新文章和現有文章的更新。
 
 | 發佈日期 | 名稱 | 類型 | 說明 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026 年 10 月 | [電子郵件Designer概觀](https://experienceleague.adobe.com/zh-hant/docs/marketo-learn/tutorials/email-marketing/email-designer-overview){target="_blank"} | 影片 | 進一步瞭解Marketo Engage中的進階電子郵件Designer。 |
 | 2026 年 9 月 | [Sales Qualifier概觀](https://experienceleague.adobe.com/zh-hant/docs/sales-qualifier/using/home){target="_blank"} | 影片 | 瞭解Sales Qualifier產品，包括其功能。 |
 
 * [Marketo Engage教學課程](https://experienceleague.adobe.com/zh-hant/docs/marketo-learn/tutorials/overview){target="_blank"} — 瀏覽教學課程庫並充份運用Marketo Engage。
@@ -967,7 +953,11 @@ New articles and updates to existing articles for [!DNL Marketo].
 
 | 發佈日期 | 名稱 | 類型 | 說明 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026 年 10 月 | [路由器逐步說明](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/fusion/universal-connectors-and-routing/routers-walkthrough.html?lang=zh-Hant){target="_blank"} | 影片 | 瀏覽Adobe Workfront Fusion中的路由器。 |
+| 2026年12 | [與跨專案前置任務建立相依性](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/manage-work/intermediate-projects/understand-cross-project-predecessors.html?lang=zh-Hant){target="_blank"} | 影片 | 瞭解如何使用甘特圖、投資組合檢視、任務檢視和報告來遵循相依性，在[!DNL Workfront]中建立和追蹤跨專案前置任務。 |
+| 2026 年 11 月 | [使用基準線、快照和自動化報表進行主要專案追蹤](https://experienceleague.adobe.com/zh-hant/docs/workfront-learn/tutorials-workfront/manage-work/intermediate-projects/baselines-snapshots-and-automated-reports){target="_blank"} | 影片 | 瞭解追蹤[!DNL Workfront]中歷史任務資料的三種方法：基準線、快照和自動化任務報告電子郵件。 |
+| 2026 年 11 月 | [主要期間型別和任務限制](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/manage-work/intermediate-projects/understand-and-manage-duration-types-and-task-constraints.html?lang=zh-Hant){target="_blank"} | 影片 | 瞭解期間型別和任務限制，以及如何在專案中正確設定它們。 |
+
+[頁面頂端](#top)
 
 <!--
 #### New [!DNL Workfront] support knowledge base
@@ -994,10 +984,6 @@ New articles and updates to existing articles for [!DNL Workfront].
 
 GenStudio for Performance Marketing 的教學影片。
 
-| 發佈日期 | 名稱 | 類型 | 說明 |
-| ----------- | ---------- | ---------- | ---------- |
-| 2026 年 7 月 | [GenStudio Figma整合示範](https://experienceleague.adobe.com/zh-hant/docs/genstudio-for-performance-marketing/user-guide/integrations/figma-plugin#convert-figma-frames-to-photoshop){target="_blank"} | 影片 | 觀看GenStudio for Performance Marketing中Figma整合的示範，包括如何將Figma框架轉換為Photoshop。 |
-
 **GenStudio for Performance Marketing 資源**
 
 * [Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/zh-hant/browse/genstudio-for-performance-marketing){target="_blank"} (全自助功能)
@@ -1016,9 +1002,7 @@ GenStudio for Performance Marketing 的教學影片。
 
 | 發佈日期 | 應用程式 | 名稱 | 類型 | 說明 |
 | ----------- | ---------- | ---------- | ---------- | ---------- |
-| 2026 年 10 月 | Acrobat | [建立播客](https://experienceleague.adobe.com/zh-hant/docs/document-cloud-learn/acrobat-learning/get-started/ai/podcast){target="_blank"} | 影片 | 瞭解如何從Acrobat Studio中的檔案建立AI產生的播客，然後隨著內容變更來自訂和更新。 |
-| 2026 年 10 月 | Acrobat Analyzer | [建構：尋找轉包中的利潤風險](https://experienceleague.adobe.com/zh-hant/docs/document-cloud-learn/acrobat-learning/analyzer/use-cases/identify-margin-erosion){target="_blank"} | 影片 | 瞭解建置和專案團隊如何在Acrobat Studio中使用Analyzer來尋找未接的變更訂單、過時RFI和分包合約保護中的差距，以免影響利潤。 |
-| 2026 年 10 月 | Acrobat Analyzer | [資訊安全稽核：識別廠商風險](https://experienceleague.adobe.com/zh-hant/docs/document-cloud-learn/acrobat-learning/analyzer/use-cases/vendor-risk){target="_blank"} | 影片 | 瞭解Acrobat Studio中的Analyzer如何主動識別供應商合約中的資訊安全性風險。 |
+| 2026 年 11 月 | Acrobat Sign | [在傳送之前編輯檔案和範本](https://experienceleague.adobe.com/zh-hant/docs/document-cloud-learn/sign-learning-hub/getting-started/getting-started-sending/edit){target="_blank"} | 影片 | 瞭解如何直接在Acrobat Sign中更新檔案內容、取代影像以及進行範本更正。 |
 
 若要瀏覽 [!DNL Document Cloud] 教學課程，請參閱：
 
@@ -1035,14 +1019,11 @@ GenStudio for Performance Marketing 的教學影片。
 
 | 發佈日期 | 名稱 | 類型 | 說明 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026 年 10 月 | [填滿剪下的空隙：B卷、音訊和快結束的剪輯](https://experienceleague.adobe.com/zh-hant/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/fill-gaps){target="_blank"} | 影片 | 瞭解如何在Premiere中使用「產生延伸」，從您已經擁有的影片片段產生額外的素材，以便您能夠精確地切下需要的片段。 |
-| 2026 年 10 月 | [在幾分鐘內即可形成順暢的向量模式，而非幾小時](https://experienceleague.adobe.com/zh-hant/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/seamless-vector){target="_blank"} | 影片 | 瞭解如何使用產生模式、新增您自己的標誌圖示、縮放重複，以及使用產生式重新上色來建立三種色彩，在Illustrator中建立順暢的品牌模式。 |
-| 2026 年 10 月 | [將平面向量圖轉換為任何角度，而不重新繪製](https://experienceleague.adobe.com/zh-hant/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/turn-flat-vector-art){target="_blank"} | 影片 | 瞭解如何使用文字轉換圖樣來探索選項、將您自己的品牌圖稿新增至重複、為不同應用程式調整圖樣大小，以及從一種可編輯的設計建置三種色彩方式。 |
-| 2026 年 10 月 | [更快取得粗略資料](https://experienceleague.adobe.com/zh-hant/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/rough-cut){target="_blank"} | 影片 | 瞭解如何使用文字型編輯和Media Intelligence，在Premiere中從訪談和B卷建立粗略剪輯，而不用擦除每個剪輯。 |
-| 2026 年 10 月 | [建置預設集以在整個拍攝中取得一致的顏色](https://experienceleague.adobe.com/zh-hant/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/build-presets){target="_blank"} | 影片 | 瞭解如何在Lightroom中建立顏色預設集，然後透過Firefly中的大量動作將顏色等級套用至批次影像。 |
-| 2026 年 10 月 | 午餐前[20個方向（從一份簡報）](https://experienceleague.adobe.com/zh-hant/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/one-brief){target="_blank"} | 影片 | 瞭解如何使用Firefly展示板，將創意簡報轉換為視覺方向的共用展示板，然後編輯為兩或三個值得辯護的面板。 |
-| 2026 年 10 月 | [從簡報到分鏡指令碼：在生產之前探索視訊方向](https://experienceleague.adobe.com/zh-hant/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/brief-to-storyboard){target="_blank"} | 影片 | 瞭解如何在Firefly展示板上將簡短和幾個參考轉換成指令碼畫面、產生短動作測試，以及並排比較兩個方向。 |
-| 2026 年 10 月 | [加快潤飾速度並保留原始畫素](https://experienceleague.adobe.com/zh-hant/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/retouch-faster){target="_blank"} | 影片 | 瞭解如何在Photoshop中使用協調功能將自然陰影新增至產品像片，同時保持原始畫素不變。 |
+| 2026 年 11 月 | [將向量圖移至InDesign版面配置並封裝以進行移交](https://experienceleague.adobe.com/zh-hant/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/vector-to-layout){target="_blank"} | 影片 | 瞭解如何透過InDesign中的AI助理檢查列印版面配置是否有出血、溢排文字和缺少的字型或連結，然後在Preflight中驗證並封裝一切以進行移交。 |
+| 2026 年 11 月 | [使用產生式工具清理並調整影像](https://experienceleague.adobe.com/zh-hant/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/adapt){target="_blank"} | 影片 | 瞭解如何使用「產生式展開」、「產生式填色」和圖層遮色片，來展開場景、調整背景，以及將編輯內容與Photoshop中的原始影像混合。 |
+| 2026 年 11 月 | [拉取對話方塊、氣氛和雜訊分開](https://experienceleague.adobe.com/zh-hant/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/pull-noise){target="_blank"} | 影片 | 瞭解如何使用Premiere Essential Sound面板中的AI增強工具拯救有風的訪談音訊，讓聲音向前移動並減少背景噪音。 |
+| 2026 年 11 月 | [從草圖到清除、可編輯的向量](https://experienceleague.adobe.com/zh-hant/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/sketch-to-clean){target="_blank"} | 影片 | 瞭解如何在Illustrator中使用「從概念到向量」將草圖轉換為可編輯的向量圖稿，然後調整草圖，並使用「產生式重新上色」探索色彩選項。 |
+| 2026 年 11 月 | [跨鏡頭符合色彩，不需要色輪](https://experienceleague.adobe.com/zh-hant/docs/creative-cloud-enterprise-learn/cce-learning-hub/cceoverview/cceaitutorials/match-color){target="_blank"} | 影片 | 瞭解如何使用Premiere中的色彩模式來平衡一個鏡頭、將等級複製到類似的片段，以及微調特定顏色，讓不同亮度的快照看起來像是屬於相同的編輯。 |
 
 ### [!DNL Adobe Brand Concierge]影片和支援文章 {#tutorials-brand-concierge}
 
@@ -1054,16 +1035,9 @@ GenStudio for Performance Marketing 的教學影片。
 
 | 發佈日期 | 名稱 | 類型 | 說明 |
 | ----------- | ---------- | ---------- | ---------- |
+| 2026 年 11 月 | [設定即時聊天和會議預訂](https://experienceleague.adobe.com/zh-hant/docs/brand-concierge/content/live-chat-and-meeting-booking/configure-live-chat-and-meeting-booking){target="_blank"} | 影片 | 瞭解如何在[!DNL Brand Concierge]中透過Live Chat和Meeting Booking設定銷售移交，包括路由型別和銷售技能的移交。 |
 | 2026 年 11 月 | [在Marketo中使用Brand Concierge活動](https://experienceleague.adobe.com/zh-hant/docs/brand-concierge/content/live-chat-and-meeting-booking/use-brand-concierge-activities-in-marketo){target="_blank"} | 教學課程 | 瞭解Brand Concierge如何將潛在客戶詳細資料和參與活動傳送至Marketo，以及如何將其用於智慧行銷活動。 |
 | 2026 年 11 月 | [設定即時聊天和會議的可用性和路由](https://experienceleague.adobe.com/zh-hant/docs/brand-concierge/content/live-chat-and-meeting-booking/configure-availability-and-routing-for-live-chat-and-meetings){target="_blank"} | 教學課程 | 瞭解代表如何設定其可用性，以及管理員如何為Brand Concierge Live Chat和會議預約建立路由規則。 |
-| 2026 年 10 月 | [即時聊天和會議預訂：端對端體驗](https://experienceleague.adobe.com/zh-hant/docs/brand-concierge/content/live-chat-and-meeting-booking/live-chat-and-meeting-booking-end-to-end-experience){target="_blank"} | 教學課程 | 瞭解Brand Concierge如何透過即時聊天或會議預約將網站訪客與代表連結在一起。 |
-| 2026 年 10 月 | [使用查詢服務與終端機匯出交談](https://experienceleague.adobe.com/zh-hant/docs/brand-concierge/content/getting-started/exporting-conversations-using-query-service-and-terminal){target="_blank"} | 教學課程 | 瞭解如何使用Brand Concierge查詢服務和終端機，儲存和匯出Experience Platform交談。 |
-| 2026 年 10 月 | [使用Adobe CX Enterprise Coworker匯出交談](https://experienceleague.adobe.com/zh-hant/docs/brand-concierge/content/getting-started/exporting-conversations-using-adobe-cx-enterprise-coworker){target="_blank"} | 教學課程 | 瞭解如何使用Brand Concierge查詢服務及同事來儲存和匯出Experience Platform交談。 |
-| 2026 年 10 月 | [多語言功能](https://experienceleague.adobe.com/zh-hant/docs/brand-concierge/content/getting-started/multilingual-capabilities){target="_blank"} | 教學課程 | 瞭解Brand Concierge如何讓您選擇每個禮賓執行個體的回應語言，以便即使知識來源使用其他語言，交談也能本地化。 |
-| 2026 年 10 月 | [測量品質並設定護欄](https://experienceleague.adobe.com/zh-hant/docs/brand-concierge/content/go-live-guide/measuring-quality-and-setting-guardrails){target="_blank"} | 教學課程 | 瞭解如何建立一組黃金般的範例問題和理想答案，並為敏感主題定義護欄，以在啟動之前衡量和驗證您的Brand Concierge品質。 |
-| 2026 年 10 月 | [與Marketo整合](https://experienceleague.adobe.com/zh-hant/docs/brand-concierge/content/getting-started/integration-with-marketo){target="_blank"} | 教學課程 | 瞭解Brand Concierge如何與Marketo Engage整合，以便透過Concierge對話擷取的潛在客戶自動流入Marketo，成為您可以在Smart Campaigns中使用的原生活動。 |
-| 2026 年 10 月 | [技術設定和選用功能](https://experienceleague.adobe.com/zh-hant/docs/brand-concierge/content/go-live-guide/technical-setup-and-optional-features){target="_blank"} | 教學課程 | 瞭解部署Brand Concierge所需的技術設定（標籤管理、頁面鎖定目標、AEP沙箱和資料串流），以及會議預訂、即時聊天和Marketo整合等選用功能。 |
-| 2026 年 10 月 | [您的上線前檢查清單和轉出計畫](https://experienceleague.adobe.com/zh-hant/docs/brand-concierge/content/go-live-guide/your-pre-go-live-checklist-and-rollout-plan){target="_blank"} | 教學課程 | 逐步進行Brand Concierge的上線前檢查清單，瞭解如何逐步展開（從內部測試到完整流量），同時在此過程中監控品質。 |
 
 ### [!DNL Adobe Brand Visibility] （先前稱為[!DNL Adobe LLM Optimizer]）影片和支援文章 {#tutorials-llm-optimizer}
 
@@ -1075,32 +1049,7 @@ GenStudio for Performance Marketing 的教學影片。
 
 | 發佈日期 | 名稱 | 類型 | 說明 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026 年 10 月 | [什麼是Google偏好的來源？](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/news-and-insights/what-are-google-preferred-sources){target="_blank"} | 影片 | 瞭解Google的偏好來源功能有何作用、為何成長迅速，以及如何使用兩行HTML將其新增。 |
-| 2026 年 10 月 | [什麼是WebMCP？](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/news-and-insights/what-is-webmcp){target="_blank"} | 影片 | 瞭解WebMCP如何讓網頁公開AI代理程式可直接呼叫的工具、它與MCP有何不同，以及要從何處開始。 |
-| 2026 年 10 月 | [影響測量引擎如何運作？](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/measurement/how-does-the-impact-measurement-engine-work){target="_blank"} | 影片 | Adobe Brand Visibility中的「影響測量引擎」會測量最佳化前後的AI可見度，並自動建立前後報表。 |
-| 2026 年 10 月 | [您必須將整個網站最佳化嗎？](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/technical/do-you-have-to-optimize-your-entire-website){target="_blank"} | 影片 | 瞭解Adobe Brand Visibility如何讓您選擇要最佳化的頁面、代理其餘的頁面保持不變，以及隨時回覆。 |
-| 2026 年 10 月 | 2026年5月從ChatGPT增加[引薦流量](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/measurement/referral-traffic-increase-from-chatgpt-in-may-2026){target="_blank"} | 影片 | 瞭解ChatGPT現在如何超連結品牌提及，推動約60%的引薦流量增加，並將其從品牌頻道變回流量頻道。 |
-| 2026 年 10 月 | [AI助理如何決定何時使用外部來源，以及什麼是引文？](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/foundations/how-do-ai-assistants-decide-when-to-use-outside-sources-and-what-are-citations){target="_blank"} | 影片 | 瞭解AI助理如何從訓練資料中回答和擷取即時來源，以及引述的真實含義，包括為什麼有些引述產生幻覺。 |
-| 2026 年 10 月 | [如何撰寫提示，提供您可靠的可重複地理位置深入分析](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/foundations/how-do-you-write-prompts-that-give-you-reliable-repeatable-geo-insights){target="_blank"} | 影片 | 瞭解如何將GEO提示視為真實、特定且可重複的測試案例，並加以版本化以取得穩定、可靠的AI可見度深入分析。 |
-| 2026 年 10 月 | [目前無法在GEO測量的專案，以及測量將如何隨著時間改善](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/measurement/what-we-cant-measure-well-yet-in-geo-and-how-measurement-will-improve-over-time){target="_blank"} | 影片 | GEO測量很困難，因為AI是不確定的，而且會因地區和個人化而有所不同。 瞭解目前難以測量的內容及其改善情況。 |
-| 2026 年 10 月 | [哪些技術基本知識可協助LLM正確抓取和解讀您的網站？](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/technical/what-technical-basics-help-llms-crawl-and-interpret-your-website-correctly){target="_blank"} | 影片 | 瞭解可讓LLM抓取您的網站的技術基本知識，從robots.txt和CDN機器人規則到使用者端轉譯，讓您的內容保持可見和可編輯。 |
-| 2026 年 10 月 | [什麼是代理流量，它如何通知最佳化決定？](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/measurement/what-is-agentic-traffic-and-how-can-it-inform-optimization-decisions){target="_blank"} | 影片 | 代理流量正在與您的網站進行AI互動。 瞭解監控點選、成功率和內容可見度如何引導您的最佳化決策。 |
-| 2026 年 10 月 | [正在新增AI友善的頁面摘要嗎？](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/technical/is-adding-ai-friendly-page-summaries-cloaking){target="_blank"} | 影片 | 瞭解為什麼為代理程式新增AI友善摘要不會遮蓋，因為在Edge中最佳化會重新組織頁面上已存在的內容。 |
-| 2026 年 10 月 | [LLM如何運作：行銷人員指南](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/foundations/how-llms-work-a-marketers-guide){target="_blank"} | 影片 | 瞭解大型語言模型如何使用RAG預測、學習和擷取來源，以及為何引文是GEO的全新可見度。 |
-| 2026 年 10 月 | [在AI答案中被提及和被引述之間有何差異？](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/foundations/what-is-the-difference-between-being-mentioned-and-being-cited-in-an-ai-answer){target="_blank"} | 影片 | 提及內容會在文字中命名您的品牌；引文會以來源連結您的頁面。 瞭解為何引文來自擷取，且是較強的可見度訊號。 |
-| 2026 年 10 月 | [為何情緒在AI答案中很重要，以及情緒分析會遺漏哪些內容？](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/brand-presence/why-does-sentiment-matter-in-ai-answers-and-what-can-sentiment-analysis-miss){target="_blank"} | 影片 | 情緒會影響AI如何回應您的品牌，但分析可能會誤讀諷刺和業界術語。 瞭解內容在追蹤時為何重要。 |
-| 2026 年 10 月 | [如何監視AI品牌回應中的地區差異](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/brand-presence/how-to-monitor-regional-differences-in-ai-brand-responses){target="_blank"} | 影片 | AI答案因地區而異。 瞭解為何將位置寫入提示本身會讓品牌監控反映客戶實際看到的內容。 |
-| 2026 年 10 月 | [Bing Webmaster Tools AI效能報表](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/measurement/bing-webmaster-tools-ai-performance-report){target="_blank"} | 影片 | 探索Microsoft的Bing網站管理員工具AI效能報表 — 其如何追蹤AI答案中的引文，以及它對GEO可見度的意義。 |
-| 2026 年 10 月 | [LLMs.txt：相關嗎？ （2026年6月）](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/technical/llmstxt-is-it-relevant-june-2026){target="_blank"} | 影片 | 一項針對近5,000個AEM網站的稽核結果顯示，LLMs.txt的採用率極低，引用率極低，但Googlebot現在能讀取這些資料，因此建立這樣的網站就是廉價的保險。 |
-| 2026 年 10 月 | [為何要定期監視AI助理對您的品牌或主題的評價？](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/brand-presence/why-should-you-regularly-monitor-what-ai-assistants-say-about-your-brand-or-topic){target="_blank"} | 影片 | AI的答案會隨著模型和Web更新而快速變更。 定期監視是品牌敘述品質保證，可及早發現錯誤和遺漏引文。 |
-| 2026 年 10 月 | [大型語言模型如何決定要在回應中包含哪些引文？](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/foundations/how-do-large-language-models-llms-decide-which-citations-to-include-in-their-responses){target="_blank"} | 影片 | LLM將提示加入許多子查詢中，並引用在所有子查詢中排名良好的來源，因此深入的主題涵蓋範圍和SEO仍會推動哪些品牌被引用。 |
-| 2026 年 10 月 | [您可以如何改善AI助理對您產品或服務的評價？](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/brand-presence/what-can-you-do-to-improve-what-ai-assistants-say-about-your-products-or-services){target="_blank"} | 影片 | 讓您的網站成為最清晰、最一致的來源，並調整AI提及您品牌的第三方來源，以改善AI對您的評價。 |
-| 2026 年 10 月 | [為何將提示對應至角色，以及如何為不同的對象量身打造提示？](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/foundations/why-map-prompts-to-personas-and-how-do-you-tailor-prompts-to-different-audiences){target="_blank"} | 影片 | 將提示對應到真實人物可顯示內容獲勝或失敗的位置，因為整體受眾的平均可見度會隱藏您在AI答案中的真實位置。 |
-| 2026 年 10 月 | [提升低代理流量網域的品牌許可權](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/brand-presence/increasing-brand-authority-for-low-agentic-traffic-domains){target="_blank"} | 影片 | 建立連結、提及次數和信譽來驅動搜尋排名和AI引數，然後使用Adobe Brand Visibility來測量即使在AI流量較低的情況。 |
-| 2026 年 10 月 | [什麼是Edge的最佳化？](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/technical/what-is-optimize-at-the-edge){target="_blank"} | 影片 | Edge中的最佳化位於您的CDN中，並提供預先轉譯的HTML給AI機器人，讓這些機器人看到隱藏在使用者端JavaScript後的內容，對使用者沒有影響。 |
-| 2026 年 10 月 | [什麼是可見度分數，以及您應該使用哪些量度來測量AI可見度？](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/measurement/what-is-visibility-score-and-what-metrics-should-you-use-to-measure-ai-visibility){target="_blank"} | 影片 | 可見度分數彙總提及次數、引用次數、位置和情緒。 瞭解它測量什麼，以及要與哪些量度配對，以使AI可見度可操作。 |
-| 2026 年 10 月 | [AI機器人遮罩的預先呈現內容嗎？](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/technical/is-pre-rendering-content-for-ai-bots-cloaking){target="_blank"} | 影片 | 預先呈現不會遮蔽。 它只會讓AI代理程式看到人類看見的相同內容，符合Google在JavaScript轉譯上的指引。 |
-| 2026 年 10 月 | [Google現在透過AI概述回應您的品牌名稱](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility-learn/tutorials/news-and-insights/google-now-answers-your-brand-name-with-an-ai-overview){target="_blank"} | 影片 | Google現在會顯示大部分品牌名稱搜尋的AI概觀。 瞭解您的品牌會有哪些改變（從引文到Search Console曝光數），以及要觀看哪些改變。 |
+| 2026 年 11 月 | [Adobe Brand Visibility的新功能](https://experienceleague.adobe.com/zh-hant/docs/brand-visibility/using/essentials/whats-new){target="_blank"} | 影片 | 瞭解LLM Optimizer發展為[!DNL Brand Visibility]的新功能：新的AI可見度深入分析、更聰明的提示策略，以及更清楚的品牌量度。 |
 
 ### 客戶資料管理 - 對話 {#tutorials-voices}
 
