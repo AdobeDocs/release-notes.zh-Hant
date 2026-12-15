@@ -6,16 +6,16 @@ last-update: December 2026
 last-substantial-update: 2026-13-2026
 author: mfrei
 mini-toc-levels: 2
-source-git-commit: a1ef486f50b814ad09b2c76165c29b67db1857b0
+source-git-commit: f97d5a0af76b585a9430cdd9c3edda684072258b
 workflow-type: tm+mt
-source-wordcount: '40209'
+source-wordcount: '40224'
 ht-degree: 10%
 ---
 # [!DNL CX Enterprise]中央發行說明 — 2026年12月 {#top}
 
 此頁面可協助您尋找最新資訊：
 
-* [發行說明](#application-release-notes) — 所有[!DNL CX Enterprise]應用程式的彙總（更新日期： **2026年12月12日**）
+* [發行說明](#application-release-notes) — 所有[!DNL CX Enterprise]應用程式的彙總（更新日期： **2026年12月14日**）
 * [最新影片和支援文章](#articles) （依應用程式）
 
 若要尋找並註冊活動，請造訪[Experience League活動](https://experienceleague.adobe.com/zh-hant/events)。
@@ -30,14 +30,14 @@ ht-degree: 10%
 
 **重要：**&#x200B;此表格不是發行資訊的完整來源。 有些應用程式每週發行一次。 請經常檢視每個應用程式的發行說明頁面，以取得完整的發行詳細資訊。
 
-上次更新日期： **2026年12月12日**
+上次更新日期： **2026年12月14日**
 
 | 發行日期 | 應用程式 | 發行說明 URL | 新增功能 |
 | ------------- | ------------- | ------------- | ------------- |
 | 2026年12月10日 | **[!DNL CX Enterprise Coworker]** | [[!DNL CX Enterprise Coworker] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/more-resources/release-notes){target="_blank"} | <ul><li>**[管理信用額度](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/administration/manage-credits)：**&#x200B;管理員可以檢視已訂約、可用及已使用的信用額度，監視組織和個人使用情況，以及設定每月信用額度（12月10日）</li><li>**全球整備：**&#x200B;使用支援語言的Co-worker，並將目標市場的文字與RTF文字本地化（12月7日）</li><li>**[!DNL Coworker Chat]：**&#x200B;功能增強功能和修正，列於[!DNL Experience Platform]發行說明中</li></li></ul> |
-| 2026年12月11日 | **[!DNL Adobe Target]** | [[!DNL Adobe Target] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/target/using/release-notes/release-notes){target="_blank"} | <ul><li>**26.12.2：** [可操作的優先順序](https://experienceleague.adobe.com/zh-hant/docs/target/using/activities/actionable-priorities)：集中帳戶決定、即時測試動作、高流量位置、未使用的個人化功能和未使用的對象（12月11日）</li><li>**26.12.2：** AI Insights活動狀態橫幅會顯示合格手動A/B活動（12月11日）的測試、建議和警告狀態</li><li>**26.12.2：**&#x200B;已改善Recommendations摘要上傳診斷，包括測試連線、失敗專案原因、上傳記錄和[!DNL Coworker]說明（12月11日）</li><li>**26.12.1：**&#x200B;詢問「對象」資料庫中每個對象的[!DNL Coworker]選單以及「選件」資料庫中的每個程式碼選件</li><li>**26.11.1：** 「活動」清單中的[!DNL Coworker]進入點：「檢閱我的即時測試」按鈕和每個活動的「詢問[!DNL Coworker]」功能表</li></ul>[教學課程與支援文章](#tutorials-target) |
+| 2026年12月11日 | **[!DNL Adobe Target]** | [[!DNL Adobe Target] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/target/using/release-notes/release-notes){target="_blank"} | <ul><li>**26.12.2：** [可操作的優先順序](https://experienceleague.adobe.com/zh-hant/docs/target/using/activities/actionable-priorities)：集中帳戶決定、即時測試動作、高流量位置、未使用的個人化功能和未使用的對象（12月11日）</li><li>**26.12.2：** AI Insights活動狀態橫幅會顯示合格手動A/B活動（12月11日）的測試、建議和警告狀態</li><li>**26.12.2：**&#x200B;已改善Recommendations摘要上傳診斷，包括測試連線、失敗專案原因、上傳記錄和[!DNL Coworker]說明（12月11日）</li><li>**26.12.2：**&#x200B;已修正自動化區段報表側面板中重疊的區段詳細資料（12月11日）</li><li>**26.12.1：**&#x200B;詢問「對象」資料庫中每個對象的[!DNL Coworker]選單以及「選件」資料庫中的每個程式碼選件</li><li>**26.11.1：** 「活動」清單中的[!DNL Coworker]進入點：「檢閱我的即時測試」按鈕和每個活動的「詢問[!DNL Coworker]」功能表</li></ul>[教學課程與支援文章](#tutorials-target) |
 | 2026年12月8日 | **[!DNL Adobe Commerce]as a Cloud Service** | [Adobe Commerce as a Cloud Service發行說明](https://experienceleague.adobe.com/zh-hant/docs/commerce/cloud-service/release-notes){target="_blank"} | <ul><li>**12月發行說#2：**&#x200B;將PDF檔案附加至自訂電子郵件、取消選取的訂單專案、在Webhook中識別未儲存的購物車專案、標示運送費率無法使用、線上退款處理外付款、擷取用於建立管理員訂單的比較產品、設定優惠券到期日，以及檢視訂單編輯鏈結總計（12月8日；Sandbox、12月8日生產）</li><li>**自訂電子郵件復本：** `POST /V1/custom-email/send`接受選用的`ccEmails`和`bccEmails`陣列（12月2日）</li><li>**庫存來源指派：** REST端點會讀取和設定購物車專案上的指派來源，加上來源和庫存可用性端點（12月2日）</li><li>**購物車專案定價和折扣：** `reset_custom_price`移除自訂價格；設定為`false`的`apply_discounts`從購物車價格規則中排除專案（12月2日）</li><li>客戶希望清單端點；傳送至`collect_taxes` webhook的自訂費用；在Admin中重新設計、可搜尋的活動和Webhook清單（12月2日）</li><li>透過GraphQL可讀取和建立產品審查（預設為停用）；用於銷退折讓單篩選、訂單和退貨(RMA)的自訂屬性（11月18日）</li></ul>[教學課程與支援文章](#tutorials-commerce) |
-| 2026年12月7日 | **[!DNL Adobe Workfront Fusion]** | [Adobe Workfront Fusion 發行活動](https://experienceleague.adobe.com/zh-hant/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity){target="_blank"} | <ul><li>**深入分析頁面：** Webhook佇列和資料存放區儲存Widget （12月7日當週）</li><li>**深入分析頁面：**&#x200B;聯結器作業和團隊小工具的作業（11月30日）</li><li>**觀看記錄模組：**&#x200B;僅更新記錄以及新的和更新的記錄選項；資料結構UI V3；Power BI的應用程式API連線（11月30日）</li><li>可自訂的團隊角色；[!DNL Workfront Fusion]聯結器中的新監看記錄模組； Adobe Firefly Creative Production MCP聯結器（11月23日）</li><li>組織的MCP偏好設定；[!DNL CX Enterprise Coworker]模組取得「確認所有工具動作」選項和「Workfront」執行個體欄位（11月23日）</li></ul>[教學課程與支援文章](#tutorials-workfront) |
+| 2026 年 12 月 7 日 | **[!DNL Adobe Workfront Fusion]** | [Adobe Workfront Fusion 發行活動](https://experienceleague.adobe.com/zh-hant/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity){target="_blank"} | <ul><li>**深入分析頁面：** Webhook佇列和資料存放區儲存Widget （12月7日當週）</li><li>**深入分析頁面：**&#x200B;聯結器作業和團隊小工具的作業（11月30日）</li><li>**觀看記錄模組：**&#x200B;僅更新記錄以及新的和更新的記錄選項；資料結構UI V3；Power BI的應用程式API連線（11月30日）</li><li>可自訂的團隊角色；[!DNL Workfront Fusion]聯結器中的新監看記錄模組； Adobe Firefly Creative Production MCP聯結器（11月23日）</li><li>組織的MCP偏好設定；[!DNL CX Enterprise Coworker]模組取得「確認所有工具動作」選項和「Workfront」執行個體欄位（11月23日）</li></ul>[教學課程與支援文章](#tutorials-workfront) |
 | 2026年12月4日 | 團隊&#x200B;**的**&#x200B;[!DNL CX Enterprise Coworker] | [團隊同事發行說明](https://experienceleague.adobe.com/zh-hant/docs/coworker/content/coworker-for-teams/release-notes){target="_blank"} | <ul><li>**子網域設定：**&#x200B;子網域狀態與指引更清楚、可檢視的DNS記錄、從已驗證子網域選取的寄件者、可排序的子網域與寄件者表格，以及本地化的子網域限制和重複設定錯誤</li><li>**管理：**&#x200B;調整試用版管理欄的大小、一致的電子郵件編輯和管理標籤、自訂指示的Enter鍵提交，以及新增第一個隱藏的連絡人後鍵盤焦點還原</li><li>**電子郵件編輯：調整面板大小、電子郵件區段順暢捲動、回應說明更清楚，以及義大利文範本標題更正確時，仍可存取**&#x200B;建議</li><li>**品牌管理：**&#x200B;在取代標誌時保留標誌使用准則，顯示可操作的取代和標誌錯誤，並為無法存取的品牌網站提供指引</li><li>**聊天與技能：**&#x200B;傳送附加檔案而不新增訊息；技能儲存錯誤仍可見，不會遺失草稿</li></ul> |
 | 2026年12月3日 | **[!DNL Adobe Experience Manager]&#x200B;[!DNL Cloud Manager]** | [Experience Manager Cloud Manager 發行說明](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-manager/content/release-notes/current){target="_blank"} | <ul><li>**2026.12.0：**&#x200B;已排程的生產部署可以再次停止；管道執行詳細資訊會針對任何結果頁面開啟；大型Git會成功推送到Proxy；權杖名稱驗證錯誤會顯示（12月3日）</li><li>**2026.11.0：** AMS程式的Web層管道會將Dispatcher和Web層設定與完整棧疊部署分開部署</li><li>**2026.11.0：**&#x200B;程式碼品質(SonarQube)掃描不會再在大型專案上失敗</li><li>**2026.11.0：**&#x200B;網站使用CSV匯出顯示正確的月份標籤；重複使用存取權杖名稱不再覆寫現有的權杖</li><li>透過Smart Build模組層級的快取改善組建效能</li></ul>[教學課程與支援文章](#tutorials-aem) |
 | 2026年12月2日（2027年第一季度） | **[!DNL Adobe Workfront]** | [Adobe Workfront 產品版本](https://experienceleague.adobe.com/zh-hant/docs/workfront/using/product-announcements/product-releases/product-releases){target="_blank"} | <ul><li>公式常數；委派統一檔案核准；使用者生效日期的工作角色（12月2-3日預覽）</li><li>[!DNL Workfront Planning]的創意空間（開放Beta版，僅限Planning客戶）；接收協調員預先建立的AI共同作業人員（11月12日預覽）</li><li>新的AI Collaborator型別，專案協調員，可監視專案狀態並傳送每日或每週更新（10月29日預覽）</li><li>[!DNL CX Enterprise Coworker]取代AI助理成為在[!DNL Workfront]和已連線的Adobe系統中工作的對話式介面（從10月22日起分階段推出）</li><li>將多份檔案分組為單一核准工作流程</li></ul>[教學課程與支援文章](#tutorials-workfront) |
@@ -410,7 +410,7 @@ Experience Manager as a Cloud Service的最新影片教學課程和支援文章�
 | 2026 年 11 月 | 推送至Cloud Manager Git時出現[間歇性HTTP 429錯誤](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-45015) | 新文章 | 瞭解自動化管道在推送大型認可至Cloud Manager Git時斷斷續續地失敗，且出現錯誤並顯示&#x200B;*請求的URL傳回錯誤： 429*&#x200B;時問題的解決方案。 |
 | 2026 年 11 月 | [Cloud Manager中未部署預先建立的AEM套件](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-43622) | 新文章 | 瞭解在Cloud Manager部署後只安裝`ui.content`套件且未安裝相依套件（例如`ui.apps`）時（即使建置管道成功完成），問題的解決方案。 |
 | 2026 年 11 月 | [在生產部署後無法啟動AEM Cloud Manager UAT管道](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-44876) | 新文章 | 瞭解當AEM Cloud Manager UAT管道在生產部署後不久無法啟動，並顯示&#x200B;*錯誤*&#x200B;狀態且所有步驟處於[!UICONTROL 未啟動]狀態時的問題的解決方案。 |
-| 2026 年 11 月 | [AEM Cloud Manager IP允許清單[!UICONTROL 編輯]區段未顯示所有IP位址](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-45203) | 新文章 | 瞭解當AEM Cloud Manager中的已命名IP允許清單的[!UICONTROL 編輯]區段只顯示前一個或兩個IP位址，並且您無法捲動存取完整清單時，問題的解決方案。 |
+| 2026 年 11 月 | [AEM Cloud Manager IP允許清單[!UICONTROL 編輯]區段未顯示所有IP位址](https://experienceleague.adobe.com/en/docs/experience-cloud-kcs/kbarticles/ka-45203) | 新文章 | 瞭解當AEM Cloud Manager中的已命名IP允許清單的[!UICONTROL 編輯]區段只顯示前一個或兩個IP位址，並且您無法捲動存取完整清單時，問題的解決方案。 |
 | 2026 年 11 月 | 在Adobe Experience Manager Cloud Manager中核准生產部署期間的[體驗稽核步驟行為](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-44512) | 新文章 | 瞭解在AEM Cloud Manager的生產部署期間，體驗稽核步驟保持執行數小時，且[!UICONTROL 生產核准]選項變為可用的問題解決方案。 |
 | 2026 年 11 月 | [解決Adobe Cloud Manager管道卡在待核准上的問題](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-44859) | 新文章 | 瞭解當Adobe Cloud Manager管道執行保持擱置狀態時問題的解決方案，因為這些執行需要在某些階段手動核准，例如[!UICONTROL 部署到階段]，或在生產部署之前。 |
 | 2026 年 11 月 | [解決AEM Cloud Manager管道中的 [!DNL Java] 版本建置失敗](https://experienceleague.adobe.com/zh-hant/docs/experience-cloud-kcs/kbarticles/ka-44825) | 新文章 | 瞭解AEM Cloud Manager管道建置步驟因無法辨識的[!DNL Java]版本而失敗，且記錄顯示`.cloudmanager/java-version`檔案未包含可辨識的值，因此管道預設為[!DNL Java] 8時問題的解決方案。 |
