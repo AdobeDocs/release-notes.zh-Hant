@@ -2,12 +2,12 @@
 title: Adobe系統狀態發行說明
 description: Adobe系統狀態的版本記錄(status.adobe.com)。
 doc-type: release notes
-last-update: November 2026
+last-update: December 2026
 author: mfrei
-source-git-commit: 7c1a3d1b65801e3ae5f6b17cfc32e6e3de249fc3
+source-git-commit: 101bc2c64ddeb975081ee14fc9e94417bee7066c
 workflow-type: tm+mt
-source-wordcount: '401'
-ht-degree: 21%
+source-wordcount: '552'
+ht-degree: 17%
 ---
 
 # [!DNL Adobe System Status] 發行說明 {#status-release-notes}
@@ -22,6 +22,7 @@ ht-degree: 21%
 
 | 日期 | 更新 |
 | ------- | ------- |
+| 2026年12月10日 | <ul><li>AEM Cloud Service影響您組織的問題：檢視直接影響您組織的Adobe Experience Manager as a Cloud Service問題，並透過您偏好的通知方法（電子郵件、Slack或團隊）接收通知</li><li>改善「我的事件」相關性：檢視影響您組織並符合您權益和訂閱的事件；新的組織、權益和訂閱篩選器</li><li>改良產品訂閱建議：在建立或編輯訂閱時，更快選取符合您權益的建議</li><li>AI虛擬助理改善：在搜尋結果中檢視相關說明文章以及狀態事件</li><li>公用狀態MCP API：將Adobe Status資料連線至AI代理程式和大型語言模型；請參閱[MCP伺服器](https://developer.adobe.com/adobe-status/)檔案</li><li>公用狀態訂閱API：以程式設計方式管理訂閱；請參閱[API參考](https://developer.adobe.com/adobe-status/)</li><li>雲端術語和訂購：**Experience Cloud**&#x200B;在Adobe Status上現在名為&#x200B;**CX Enterprise**，而且雲端清單已更清楚分組和訂購</li></ul> |
 | 2026年9月16日 | <ul><li>AI虛擬助理中的內容：支援連續提示之間的內容，以進行更有效率的交談</li><li>預設首頁、雲端和產品頁面：事件現在會根據您的權益和訂閱來預設；在&#x200B;**所有**&#x200B;和&#x200B;**我的事件**&#x200B;之間切換以檢視其他事件</li><li>Status MCP （測試版）：透過Model Context Protocol (MCP)將Status API直接連線至AI代理程式和LLM；若要加入客戶測試版，請傳送電子郵件至statuscom-adobe-support@adobe.com</li></ul> |
 | 2026 年 6 月 4 日 | <ul><li>AI Virtual Assistant一般可用性：更快速、對話式存取網頁和行動裝置上的事件和訂閱資訊</li><li>Microsoft Teams通知：當您建立或編輯訂閱時，為Teams頻道的訂閱發佈進行中事件</li><li>從訂閱電子郵件（Outlook和其他行事曆）新增至行事曆，以利即將進行的維護和事件</li><li>協助工具修正與其他改善專案</li></ul> |
 | 2026年3月 | <ul><li>AI 虛擬助理 Beta 版</li><li>錯誤修正與改善功能</li></ul> |
