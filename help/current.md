@@ -3,19 +3,19 @@ title: 中央發行說明
 description: 尋找Experience Cloud應用程式發行說明的連結。 檢視新的教學課程影片、閱讀支援文章，並找到Experience League上的自助資源。
 doc-type: release notes
 last-update: December 2026
-last-substantial-update: 2026-12-16
+last-substantial-update: 2026-12-17
 author: mfrei
 mini-toc-levels: 2
-source-git-commit: 8c7d3bfff3cf0f0996ddf41f7727fb75bc3b5526
+source-git-commit: e1600088a9e2e8b092207dc180c7aa4e0b827597
 workflow-type: tm+mt
-source-wordcount: '39939'
+source-wordcount: '39989'
 ht-degree: 10%
 ---
 # [!DNL CX Enterprise]中央發行說明 — 2026年12月 {#top}
 
 此頁面可協助您尋找最新資訊：
 
-* [發行說明](#application-release-notes) — 所有[!DNL CX Enterprise]應用程式的彙總（更新日期： **2026年12月16日**）
+* [發行說明](#application-release-notes) — 所有[!DNL CX Enterprise]應用程式的彙總（更新日期： **2026年12月17日**）
 * [最新影片和支援文章](#articles) （依應用程式）
 
 若要尋找並註冊活動，請造訪[Experience League活動](https://experienceleague.adobe.com/zh-hant/events)。
@@ -30,10 +30,11 @@ ht-degree: 10%
 
 **重要：**&#x200B;此表格不是發行資訊的完整來源。 有些應用程式每週發行一次。 請經常檢視每個應用程式的發行說明頁面，以取得完整的發行詳細資訊。
 
-上次更新日期： **2026年12月16日**
+上次更新日期： **2026年12月17日**
 
 | 發行日期 | 應用程式 | 發行說明 URL | 新增功能 |
 | ------------- | ------------- | ------------- | ------------- |
+| 2026年12月15日 | **[!DNL Adobe Analytics]** | [[!DNL Analytics] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/analytics/release-notes/latest){target="_blank"} | <ul><li>**資料摘要中的DMA資料：**&#x200B;自2027年3月31日起，`geo_dma`和`m_geo_dma`仍保留在資料摘要檔案中，但僅針對具有Nielsen授權合約的組織填入；否則，它們會包含空白字串（12月15日）</li></ul>[教學課程與支援文章](#tutorials-analytics) |
 | 2026年12月14日 | **[!DNL Adobe Workfront Fusion]** | [Adobe Workfront Fusion 發行活動](https://experienceleague.adobe.com/zh-hant/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity){target="_blank"} | <ul><li>用於擷取值和檢查檔案處理狀態的Acrobat Analyzer聯結器</li><li>Veeva Vault的OAuth 2.0授權碼連線</li><li>GitHub Copilot代理程式聯結器</li><li>案例Designer設定、個人版面、我的最愛和畫布附註</li></ul>[教學課程與支援文章](#tutorials-workfront) |
 | 2026年12月11日 | **[!DNL Adobe Target]** | [[!DNL Adobe Target] 發行說明](https://experienceleague.adobe.com/zh-hant/docs/target/using/release-notes/release-notes){target="_blank"} | <ul><li>**26.12.2：** [可操作的優先順序](https://experienceleague.adobe.com/zh-hant/docs/target/using/activities/actionable-priorities)：集中帳戶決定、即時測試動作、高流量位置、未使用的個人化功能和未使用的對象（12月11日）</li><li>**26.12.2：** AI Insights活動狀態橫幅會顯示合格手動A/B活動（12月11日）的測試、建議和警告狀態</li><li>**26.12.2：**&#x200B;已改善Recommendations摘要上傳診斷，包括測試連線、失敗專案原因、上傳記錄和[!DNL Coworker]說明（12月11日）</li><li>**26.12.2：**&#x200B;已修正自動化區段報表側面板中重疊的區段詳細資料（12月11日）</li><li>**26.12.1：**&#x200B;詢問「對象」資料庫中每個對象的[!DNL Coworker]選單以及「選件」資料庫中的每個程式碼選件</li><li>**26.11.1：** 「活動」清單中的[!DNL Coworker]進入點：「檢閱我的即時測試」按鈕和每個活動的「詢問[!DNL Coworker]」功能表</li></ul>[教學課程與支援文章](#tutorials-target) |
 | 2026年12月10日 | **[!DNL Adobe Experience Manager]as a Cloud Service** | [Adobe Experience Manager as a Cloud Service 最新發行說明](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-cloud-service/content/release-notes/release-notes/release-notes-current){target="_blank"} | <ul><li>**2026.12.0：** AEM Content Advisor瀏覽器擴充功能將可在支援的編寫應用程式間插入資產和Dynamic Media轉譯</li><li>**2026.12.0：** [!DNL CX Enterprise Coworker]可以調查發佈和復寫失敗，並建議更正動作</li><li>**Assets：** AI支援的Digital Rights Management對選定北美客戶而言為有限可用性；背景移除功能可透過Beta版同事技能取得</li><li>**Forms：**&#x200B;自然語言互動式通訊編寫；作者可以在Forms Manager中建立XDP範本和片段，並在互動式通訊編輯器中加以編輯</li><li>**基礎：** Java 25支援、其他Adobe管理的CDN IP位址、APM的OpenTelemetry，以及CDN記錄轉送和已棄用Java API的更新</li></ul>[教學課程與支援文章](#tutorials-aem) |
@@ -149,7 +150,7 @@ ht-degree: 10%
 
 | 發佈日期 | 應用程式 | 名稱 | 類型 | 說明 |
 | ---------- | ---------- | ---------- | ---------- | ---------- |
-| 2026年12 | [!DNL Experience Platform], [!DNL Real-Time CDP], [!DNL Journey Optimizer] | [[!DNL Experience League LIVE]：使用Adobe Experience Platform成長積分，更快速擴充、更靈活地演化](https://engage.adobe.com/ExpLeagueLive-261202.html){target="_blank"} | 事件 | 瞭解[!DNL Experience Platform]成長積分，這是隨著您的需求變更而為[!DNL Real-Time CDP]或[!DNL Journey Optimizer]投資新增容量的彈性方式。 於太平洋時間12月2日上午8:30上線。 |
+| 2026 年 12 月 | [!DNL Experience Platform], [!DNL Real-Time CDP], [!DNL Journey Optimizer] | [[!DNL Experience League LIVE]：使用Adobe Experience Platform成長積分，更快速擴充、更靈活地演化](https://engage.adobe.com/ExpLeagueLive-261202.html){target="_blank"} | 事件 | 瞭解[!DNL Experience Platform]成長積分，這是隨著您的需求變更而為[!DNL Real-Time CDP]或[!DNL Journey Optimizer]投資新增容量的彈性方式。 於太平洋時間12月2日上午8:30上線。 |
 | 2026 年 11 月 | [!DNL Experience Platform] | [建立對象](https://experienceleague.adobe.com/zh-hant/docs/platform-learn/tutorials/audiences/audience-builder/create-audiences){target="_blank"} | 影片 | 瞭解如何定義對象，以及在[!DNL Experience Platform]中使用批次和串流評估（針對目前的對象介面更新）。 |
 
 <!-- 
@@ -174,8 +175,8 @@ New articles and updates to existing articles for [!DNL Experience Platform].
 
 | 發佈日期 | 名稱 | 類型 | 說明 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026年12 | [匯入帳戶對象](https://experienceleague.adobe.com/zh-hant/docs/platform-learn/tutorials/audiences/audience-builder/import-account-audiences){target="_blank"} | 影片 | 瞭解如何將外部帳戶清單匯入至[!DNL Real-Time CDP B2B Edition]做為帳戶對象，將其啟用至目的地，以及將這些帳戶從其他對象中排除。 |
-| 2026年12 | [設定ZoomInfo目的地](https://experienceleague.adobe.com/zh-hant/docs/platform-learn/tutorials/destinations/configure-the-zoominfo-destination){target="_blank"} | 影片 | 瞭解如何在[!DNL Experience Platform]中設定ZoomInfo目的地，並將帳戶對象傳送至ZoomInfo，包括連線、對應欄位以及檢查您的帳戶是否相符。 |
+| 2026 年 12 月 | [匯入帳戶對象](https://experienceleague.adobe.com/zh-hant/docs/platform-learn/tutorials/audiences/audience-builder/import-account-audiences){target="_blank"} | 影片 | 瞭解如何將外部帳戶清單匯入至[!DNL Real-Time CDP B2B Edition]做為帳戶對象，將其啟用至目的地，以及將這些帳戶從其他對象中排除。 |
+| 2026 年 12 月 | [設定ZoomInfo目的地](https://experienceleague.adobe.com/zh-hant/docs/platform-learn/tutorials/destinations/configure-the-zoominfo-destination){target="_blank"} | 影片 | 瞭解如何在[!DNL Experience Platform]中設定ZoomInfo目的地，並將帳戶對象傳送至ZoomInfo，包括連線、對應欄位以及檢查您的帳戶是否相符。 |
 | 2026 年 11 月 | [Adobe清潔素描技術如何解除鎖定隱私權優先的資料共同作業](https://experienceleague.adobe.com/zh-hant/docs/platform-learn/tutorials/collaboration/rtcdp-collaboration-clean-sketches-overview){target="_blank"} | 影片 | 瞭解為什麼Adobe乾淨素描技術建立、其解鎖的使用案例、其運作方式，及其主要的隱私權區分因素。 |
 
 **更多說明**
@@ -254,7 +255,7 @@ Experience Manager as a Cloud Service的最新影片教學課程和支援文章�
 
 | 發佈日期 | 應用程式 | 名稱 | 格式 | 說明 |
 | ---------- | ---------- | ---------- | ---------- | ---------- |
-| 2026年12 | [!DNL AEM Forms] | [使用地址建議和對映來增強文字輸入核心元件](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/cloud-service/forms/address-auto-complete/introduction){target="_blank"} | 程式碼範例 | 瞭解如何使用即時地址建議和互動式地圖來增強AEM Forms文字輸入核心元件，以便使用者能夠以視覺化方式選取地址並確認其位置。 |
+| 2026 年 12 月 | [!DNL AEM Forms] | [使用地址建議和對映來增強文字輸入核心元件](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/cloud-service/forms/address-auto-complete/introduction){target="_blank"} | 程式碼範例 | 瞭解如何使用即時地址建議和互動式地圖來增強AEM Forms文字輸入核心元件，以便使用者能夠以視覺化方式選取地址並確認其位置。 |
 | 2026 年 11 月 | [!DNL AEM Sites] | [AEM Edge功能概觀](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/cloud-service/edge-functions/overview#what-are-aem-edge-functions){target="_blank"} | 影片 | 瞭解AEM Edge功能的價值，檢視功能示範，並尋找教學課程以開始使用。 |
 | 2026 年 11 月 | [!DNL AEM Sites] | [使用CDN層級OIDC驗證限制頁面存取](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/sites/edge-delivery-services/authentication/cdn-oidc-authentication){target="_blank"} | 教學課程 | 瞭解如何使用Google做為身分提供者的範例，限制對CDN層級OpenID Connect (OIDC)驗證的Edge Delivery Services網站區段的存取。 |
 | 2026 年 11 月 | [!DNL AEM Forms] | [使用自訂AEM元件來顯示產生的PDF](https://experienceleague.adobe.com/zh-hant/docs/experience-manager-learn/cloud-service/forms/embed-pdf-component/introduction){target="_blank"} | 程式碼範例 | 瞭解如何建立可重複使用的AEM Embed PDF元件，該元件會叫用AEM Forms檔案產生服務並透過Adobe PDF Embed API顯示產生的PDF。 |
@@ -879,7 +880,7 @@ Adobe Commerce 的新文章和現有文章的更新。
 
 | 發佈日期 | 應用程式 | 名稱 | 類型 | 說明 |
 | ---------- | ---------- | ---------- | ---------- | ---------- |
-| 2026年12 | [!DNL Journey Optimizer] | [開始使用行銷人員適用的Adobe Journey Optimizer Loyalty](https://experienceleague.adobe.com/en/courses/ajo-get-started-with-adobe-journey-optimizer-loyalty-for-marketers){target="_blank"} | 課程 | 瞭解如何設定和啟動AI個人化的忠誠度挑戰、建置內容和歷程，以及使用報告和忠誠度分析來評估挑戰效能。 |
+| 2026 年 12 月 | [!DNL Journey Optimizer] | [開始使用行銷人員適用的Adobe Journey Optimizer Loyalty](https://experienceleague.adobe.com/zh-hant/courses/ajo-get-started-with-adobe-journey-optimizer-loyalty-for-marketers){target="_blank"} | 課程 | 瞭解如何設定和啟動AI個人化的忠誠度挑戰、建置內容和歷程，以及使用報告和忠誠度分析來評估挑戰效能。 |
 | 2026 年 11 月 | [!DNL Journey Optimizer] | 用於產生內容的[AI助理概述](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/tutorials/content-management/ai-assistant/ai-assistant-for-content-generation-overview){target="_blank"} | 影片 | 瞭解用於內容產生的AI Assistant如何透過主動建議文字和影像的內容變數來幫助行銷人員。 |
 | 2026 年 11 月 | [!DNL Journey Optimizer] | [建立歷程簡介](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/tutorials/journeys/introduction-to-building-a-journey){target="_blank"} | 影片 | 瞭解在歷程畫布中建立歷程的基本概念。 已針對目前的介面更新。 |
 | 2026 年 11 月 | [!DNL Journey Optimizer] | [角色和使用者介面](https://experienceleague.adobe.com/zh-hant/docs/journey-optimizer-learn/tutorials/introduction-to-journey-optimizer/roles-and-the-user-interface-feature-video){target="_blank"} | 影片 | 瞭解如何導覽[!DNL Journey Optimizer]、瞭解四個主要使用者角色，並尋找與您的角色相關的工具和設定，包括組織、沙箱和許可權如何塑造您的工作區。 |
@@ -950,7 +951,7 @@ New articles and updates to existing articles for [!DNL Marketo].
 
 | 發佈日期 | 名稱 | 類型 | 說明 |
 | ----------- | ---------- | ---------- | ---------- |
-| 2026年12 | [與跨專案前置任務建立相依性](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/manage-work/intermediate-projects/understand-cross-project-predecessors.html?lang=zh-Hant){target="_blank"} | 影片 | 瞭解如何使用甘特圖、投資組合檢視、任務檢視和報告來遵循相依性，在[!DNL Workfront]中建立和追蹤跨專案前置任務。 |
+| 2026 年 12 月 | [與跨專案前置任務建立相依性](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/manage-work/intermediate-projects/understand-cross-project-predecessors.html?lang=zh-Hant){target="_blank"} | 影片 | 瞭解如何使用甘特圖、投資組合檢視、任務檢視和報告來遵循相依性，在[!DNL Workfront]中建立和追蹤跨專案前置任務。 |
 | 2026 年 11 月 | [使用基準線、快照和自動化報表進行主要專案追蹤](https://experienceleague.adobe.com/zh-hant/docs/workfront-learn/tutorials-workfront/manage-work/intermediate-projects/baselines-snapshots-and-automated-reports){target="_blank"} | 影片 | 瞭解追蹤[!DNL Workfront]中歷史任務資料的三種方法：基準線、快照和自動化任務報告電子郵件。 |
 | 2026 年 11 月 | [主要期間型別和任務限制](https://experienceleague.adobe.com/docs/workfront-learn/tutorials-workfront/manage-work/intermediate-projects/understand-and-manage-duration-types-and-task-constraints.html?lang=zh-Hant){target="_blank"} | 影片 | 瞭解期間型別和任務限制，以及如何在專案中正確設定它們。 |
 
